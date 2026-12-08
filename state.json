@@ -1,336 +1,123 @@
 {
  "version": 1,
- "week_start": "2026-11-30",
+ "week_start": "2026-12-07",
  "story_of_week": {
   "story": {
-   "id": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "day": "2026-11-30",
-   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "score": 0.7089,
+   "id": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "day": "2026-12-07",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "score": 0.8865,
    "links": [
     {
+     "publisher": "CISA",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+    },
+    {
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+    },
+    {
      "publisher": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+     "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    },
+    {
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    },
+    {
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
     }
    ],
    "cves": [
-    "CVE-2026-103406",
-    "CVE-2026-103782",
-    "CVE-2026-103788",
-    "CVE-2026-107904",
-    "CVE-2026-114508",
-    "CVE-2026-114952",
-    "CVE-2026-115557",
-    "CVE-2026-119579",
-    "CVE-2026-119853",
-    "CVE-2026-120382",
-    "CVE-2026-120704",
-    "CVE-2026-120705",
-    "CVE-2026-121357",
-    "CVE-2026-121481",
-    "CVE-2026-123167",
-    "CVE-2026-123168",
-    "CVE-2026-123172",
-    "CVE-2026-123253",
-    "CVE-2026-123266",
-    "CVE-2026-123903",
-    "CVE-2026-123910",
-    "CVE-2026-123911",
-    "CVE-2026-123912",
-    "CVE-2026-124251",
-    "CVE-2026-124283",
-    "CVE-2026-129242",
-    "CVE-2026-129243",
-    "CVE-2026-129244",
-    "CVE-2026-129245",
-    "CVE-2026-129514",
-    "CVE-2026-129713",
-    "CVE-2026-130167",
-    "CVE-2026-130411",
-    "CVE-2026-130465",
-    "CVE-2026-130466",
-    "CVE-2026-130467",
-    "CVE-2026-130468",
-    "CVE-2026-130469",
-    "CVE-2026-131202",
-    "CVE-2026-131253",
-    "CVE-2026-131287",
-    "CVE-2026-131304",
-    "CVE-2026-132165",
-    "CVE-2026-132802",
-    "CVE-2026-132803",
-    "CVE-2026-132804",
-    "CVE-2026-132805",
-    "CVE-2026-132806",
-    "CVE-2026-132807",
-    "CVE-2026-132808"
+    "CVE-2025-54510",
+    "CVE-2026-121229",
+    "CVE-2026-124286",
+    "CVE-2026-124827",
+    "CVE-2026-125690",
+    "CVE-2026-125812",
+    "CVE-2026-125958",
+    "CVE-2026-127148",
+    "CVE-2026-133468",
+    "CVE-2026-136706",
+    "CVE-2026-136858",
+    "CVE-2026-136998",
+    "CVE-2026-137285",
+    "CVE-2026-137286",
+    "CVE-2026-137287",
+    "CVE-2026-137288",
+    "CVE-2026-137289",
+    "CVE-2026-137290",
+    "CVE-2026-137291",
+    "CVE-2026-137292",
+    "CVE-2026-137293",
+    "CVE-2026-137294",
+    "CVE-2026-137295",
+    "CVE-2026-137296",
+    "CVE-2026-137297",
+    "CVE-2026-137330",
+    "CVE-2026-137843",
+    "CVE-2026-139281",
+    "CVE-2026-139934",
+    "CVE-2026-141380",
+    "CVE-2026-141687",
+    "CVE-2026-141690",
+    "CVE-2026-141711",
+    "CVE-2026-141722",
+    "CVE-2026-141728",
+    "CVE-2026-141751",
+    "CVE-2026-141764",
+    "CVE-2026-141839",
+    "CVE-2026-141840",
+    "CVE-2026-141847",
+    "CVE-2026-141857",
+    "CVE-2026-141877",
+    "CVE-2026-141896",
+    "CVE-2026-141903",
+    "CVE-2026-144337",
+    "CVE-2026-145693",
+    "CVE-2026-42897",
+    "CVE-2026-45530",
+    "CVE-2026-47496",
+    "CVE-2026-47501"
    ],
-   "text": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate networks, spies are finding new ways to hide their activity, and AI is helping attackers get more done. Defenders are also experimenting with AI to fix bugs without taking systems offline. What's worth paying attention to this week is how these attacks start, how little they sometimes need to succeed, and what gets missed along the way. Here's what turned up. ⚡ Threat of the Week Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation — Drupal warned that a \"highly critical\" security flaw impacting Drupal core has been actively exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states that could still be abused to facilitate site takeover even after the fix. Drupal acknowledged that the vulnerability is being exploited in the wild, but emphasized that site owners who have already secured the installer (\"install.php\") are not impacted. Drupal has not shared any information on the attacks, and it's unclear who is behind the exploitation. No Two Tools in Your Stack Agree on Your Assets. AI Will Act on One Anyway. Every tool in your stack is right from where it sits, and they still disagree. Adapt26 Virtual brings together security leaders who verified their data before adding AI, IDC's Michelle Abraham on why severity scores alone fall short, and Mikko Hypponen on AI-armed attackers. Free, with CPE credits. Save Your Seat ➝ 🔔 Top News - 1Password Discloses Data Breach — Popular password management software 1Password disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. It noted that no customer vault content, including secrets, passwords, and other vault items, account recovery keys, or the keys that secure them, was accessed or compromised as a result of the breach. It also stated that customers do not need to take any action, but cautioned them to stay vigilant against unexpected phishing attempts. 1Password said an unknown attacker gained access to an employee's corporate GitHub account and then used the access to malicious code to its backend services. - Iran-Aligned Volant Manticore Goes After Cyprus — An Iranian cyber espionage group known as Volant Manticore is targeting Cypriot entities as part of a sustained campaign designed to deliver malware families like KuboShell and the Homa Framework. Cyprus's deepening ties with Israel and its role as a hub for Western military operations in the region have likely made it an attractive target for Iranian threat actors, according to Check Point. Volant Manticore is likely an offshoot of the Iranian threat group MuddyWater, tasked primarily with spying on organizations in the country on behalf of Iran's Ministry of Intelligence and Security (MOIS). - North Korea-Linked PolinRider Poisons 1000s of GitHub Repositories — The North Korean threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads. The loader is designed to contact an Ethereum smart contract to fetch a destination address and then use it to retrieve next-stage payloads. Similar to campaigns that weaponize developer repositories and code packages, the attacks exploit developers' willingness to download, build, and run code assumed to be trustworthy. In this campaign, the malicious code is disguised as part of job-recruitment exercises for .NET developers. Such efforts, in turn, can turn routine development actions into infection vectors, potentially spreading malware and malicious code through the software supply chain. - OpenAI and Cisco Unveil Shirudo — OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. The AI upstart called the initiative a \"first step\" toward \"self-defending infrastructure\" that can adapt itself to new threats while the services continue to run and enable defenders to test and deploy fixes without any disruption. Shirudo is being pitched as a way for defenders to test temporary safeguards (aka shields) and check if they block behavior that exposes a vulnerability, while letting legitimate requests pass through. Once a shield is approved by an operator, it can be deployed without having to stop the service. - Hex Package Manager Warns of Security Incident — Hex, the package manager for Elixir and Erlang, said unknown threat actors exploited a critical security flaw (CVE-2026-129514, CVSS score: 10.0) to execute arbitrary commands on November 23, 2026. \"We blocked the traffic and deployed a fix within 20 minutes,\" Hex said. \"We found no evidence of unauthorized package modifications, database changes, or that the attacker maintained access to our systems. However, because database reads are not logged, we cannot rule out that the attacker accessed data stored in the database, including email addresses, password hashes, API key hashes, 2FA secrets, sessions, and audit logs.\" Between 6:16 and 6:29 p.m. on November 23, 2026, the attacker sent 69 malicious requests to hex.pm. Six of its web servers were affected. All hex.pm servers were replaced with a patched build that rejected these payloads by 6:30 p.m. that same day. The vulnerability is said to have been present in the registry's code since February 2016. ️🔥 Trending CVEs Bugs drop weekly, and the gap between a patch and an exploit is shrinking fast. These are the heavy hitters for the week: high-severity, widely used, or already being poked at in the wild. Check the list, patch what you have, and hit the ones marked urgent first — CVE-2026-124251 (WPIDE plugin), CVE-2026-82981 (WHMCS), CVE-2026-134401 (Google Chrome), CVE-2026-50691 (Microsoft Copilot), CVE-2026-130167, GHSA-9p7v-45m2-wxgj, GHSA-f2cw-9483-7vcp, GHSA-gx3v-3x3v-f8r5 (n8n), CVE-2026-131202, CVE-2026-131304, CVE-2026-131253, CVE-2026-131287, CVE-2026-76535 (Splunk), CVE-2026-86312 (Apache Solr), CVE-2026-120382 (Synology DSM), CVE-2026-119853 (Windows Remote Access API), CVE-2026-96805 (Elecbrakes), CVE-2026-134815 (simple-git), CVE-2026-133325 (Apache Tomcat), CVE-2026-123910, CVE-2026-123911, CVE-2026-123912, CVE-2026-123903 (Broadcom VMware), CVE-2026-129514 (Hex.pm), CVE-2026-129713 (Danfoss AK-SM 8xxA Series), CVE-2026-107904 (Joomla Easy File Uploader), CVE-2026-121481 (OpenSSL), CVE-2026-123168, CVE-2026-82319, CVE-2026-82315, CVE-2026-82316, CVE-2026-82320, CVE-2026-82321, CVE-2026-82322, CVE-2026-123172, CVE-2026-123167 (SolarWinds Serv-U), CVE-2026-130469, CVE-2026-130468, CVE-2026-130467, CVE-2026-130466, CVE-2026-130465 (Wireshark), CVE-2026-123266, CVE-2026-132877, CVE-2026-123253, CVE-2026-121357, CVE-2026-119579 (Adobe), CVE-2026-103782, CVE-2026-103788 (Dell Enterprise Sonic Distribution), CVE-2026-136834, CVE-2026-136835, CVE-2026-136836, CVE-2026-136837 (Jenkins), CVE-2026-76422, CVE-2026-76411, CVE-2026-76415, CVE-2026-76414, CVE-2026-76416, CVE-2026-76417, CVE-2026-76421, CVE-2026-76430, CVE-2026-76516, CVE-2026-76515 (ClamAV), CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324 (Mitel MiCollab), CVE-2026-103406 (HPE Juniper Session Smart Conductor and Session Smart Router), CVE-2026-120705, CVE-2026-129243, CVE-2026-129245, CVE-2026-120704, CVE-2026-129244, CVE-2026-129242 (GeoServer), CVE-2026-136716 (Drupal), CVE-2026-114508 (Laravel), CVE-2026-99362 aka NFS2ROOT (Linux kernel), CVE-2026-115557, CVE-2026-114952 (MySQL), CVE-2026-47501 aka ForgePtr (NVIDIA Linux GPU driver), CVE-2026-28336 (SolarWinds Dameware), CVE-2026-132802, CVE-2026-132803, CVE-2026-132804, CVE-2026-132805, CVE-2026-132806, CVE-2026-132807, CVE-2026-132808 (UniFi Access Application), GHSA-5x85-g4vc-gq53 (Cacti), GHSA-cfvg-5q96-8mhm (RabbitMQ), GHSA-7h7w-m82c-x2xg (RubyGems Registry), CVE-2026-133555 (db_connection), CVE-2026-130411 (flop), CVE-2026-124283 (Ash), an arbitrary command execution vulnerability in iTerm2, an one-click remote code execution vulnerability chain in Mattermost, and multiple vulnerabilities in Roundcube and Tanium. 🎥 Cybersecurity Webinars - 8 Million Security Events Reveal Why Attackers Can Hide Behind Tools You Already Trust → Attackers abuse legitimate IT tools to evade detection, but only about 12 in a million uses are malicious. Join this webinar to learn how to distinguish real threats from normal activity without drowning in alerts. - 6,000 Social Engineering Attacks Reveal Why MFA Still Fails to Stop Account Takeovers → AI-powered phishing and voice scams are evolving, while attackers exploit weaker authentication and recovery paths to bypass MFA. Join this webinar to uncover real attack techniques and learn how to prevent account takeovers. 📰 Around the Cyber World - A stock exchange in an African country was targeted by what appears to be an AI-assisted cyber attack. \"Attackers used a likely AI-authored toolkit to hunt for credentials at an African stock exchange and test them against systems close to its financial operations,\" Broadcom-owned Symantec said. \"At one point during the breach, 41 PowerShell modules ran under a webshell on an Internet Information Services (IIS) server in three minutes and twelve seconds, with a new module starting every few seconds.",
+   "text": "CISA Adds One Known Exploited Vulnerability to Catalog CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. - CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance. This product is provided subject to this Notification and this Privacy & Use policy.",
    "summary": null,
-   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
+   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg",
    "image_credit": "The Hacker News",
-   "image_link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+   "image_link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
   },
   "content": {
-   "what_happened": "Drupal warned of a highly critical vulnerability CVE-2026-136716 being actively exploited in the wild, allowing site takeover through improper checks for exceptional conditions, and 1Password disclosed a breach where an attacker accessed an employee's corporate GitHub account and injected malicious code into backend services. Who is affected: Drupal site owners with unsecured installer pages (install.php), and 1Password customers whose password vaults and secrets were not accessed but could face phishing risks. What changed: The Drupal flaw CVE-2026-136716 relates to prior CVE-2026-132165 (Fail2Install) and remains exploitable in installation states; the Hex package manager incident CVE-2026-129514 (CVSS 10.0) allowed arbitrary command execution, affecting 6 web servers and potentially exposing email addresses, password hashes, API keys, 2FA secrets, sessions, and audit logs. Fix: Drupal emphasized that securing the installer (install.php) mitigates the risk, and Hex blocked the attack traffic and deployed a patched build within 20 minutes of the November 23, 2026 incident, replacing all affected servers with a fix that rejected the malicious payloads.",
-   "who_affected": null,
-   "what_changed": null,
-   "mitigation": null,
+   "what_happened": "CISA added CVE-2026-145693, a Microsoft Exchange Server cross-site scripting vulnerability, to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation.",
+   "who_affected": "Federal Civilian Executive Branch agencies and the federal enterprise are at risk from malicious cyber actors exploiting this vulnerability.",
+   "what_changed": "BOD 26-04 now requires federal agencies to prioritize rapid remediation of KEV Catalog vulnerabilities on publicly exposed assets and to check for prior compromise before patching.",
+   "mitigation": "Agencies should patch CVE-2026-145693 and follow BOD 26-04 guidance to verify exploitation status before and after applying updates.",
    "is_excerpt": false
   },
-  "set_on": "2026-11-30",
+  "set_on": "2026-12-07",
   "updated_on": null
  },
  "history": [
-  {
-   "id": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "day": "2026-11-30",
-   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "score": 0.6775,
-   "links": [
-    {
-     "publisher": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
-    }
-   ],
-   "cves": [
-    "CVE-2026-103406",
-    "CVE-2026-103782",
-    "CVE-2026-103788",
-    "CVE-2026-107904",
-    "CVE-2026-114508",
-    "CVE-2026-114952",
-    "CVE-2026-115557",
-    "CVE-2026-119579",
-    "CVE-2026-119853",
-    "CVE-2026-120382",
-    "CVE-2026-120704",
-    "CVE-2026-120705",
-    "CVE-2026-121357",
-    "CVE-2026-121481",
-    "CVE-2026-123167",
-    "CVE-2026-123168",
-    "CVE-2026-123172",
-    "CVE-2026-123253",
-    "CVE-2026-123266",
-    "CVE-2026-123903",
-    "CVE-2026-123910",
-    "CVE-2026-123911",
-    "CVE-2026-123912",
-    "CVE-2026-124251",
-    "CVE-2026-124283",
-    "CVE-2026-129242",
-    "CVE-2026-129243",
-    "CVE-2026-129244",
-    "CVE-2026-129245",
-    "CVE-2026-129514",
-    "CVE-2026-129713",
-    "CVE-2026-130167",
-    "CVE-2026-130411",
-    "CVE-2026-130465",
-    "CVE-2026-130466",
-    "CVE-2026-130467",
-    "CVE-2026-130468",
-    "CVE-2026-130469",
-    "CVE-2026-131202",
-    "CVE-2026-131253",
-    "CVE-2026-131287",
-    "CVE-2026-131304",
-    "CVE-2026-132165",
-    "CVE-2026-132802",
-    "CVE-2026-132803",
-    "CVE-2026-132804",
-    "CVE-2026-132805",
-    "CVE-2026-132806",
-    "CVE-2026-132807",
-    "CVE-2026-132808"
-   ],
-   "text": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate networks, spies are finding new ways to hide their activity, and AI is helping attackers get more done. Defenders are also experimenting with AI to fix bugs without taking systems offline. What's worth paying attention to this week is how these attacks start, how little they sometimes need to succeed, and what gets missed along the way. Here's what turned up. ⚡ Threat of the Week Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation — Drupal warned that a \"highly critical\" security flaw impacting Drupal core has been actively exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states that could still be abused to facilitate site takeover even after the fix. Drupal acknowledged that the vulnerability is being exploited in the wild, but emphasized that site owners who have already secured the installer (\"install.php\") are not impacted. Drupal has not shared any information on the attacks, and it's unclear who is behind the exploitation. No Two Tools in Your Stack Agree on Your Assets. AI Will Act on One Anyway. Every tool in your stack is right from where it sits, and they still disagree. Adapt26 Virtual brings together security leaders who verified their data before adding AI, IDC's Michelle Abraham on why severity scores alone fall short, and Mikko Hypponen on AI-armed attackers. Free, with CPE credits. Save Your Seat ➝ 🔔 Top News - 1Password Discloses Data Breach — Popular password management software 1Password disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. It noted that no customer vault content, including secrets, passwords, and other vault items, account recovery keys, or the keys that secure them, was accessed or compromised as a result of the breach. It also stated that customers do not need to take any action, but cautioned them to stay vigilant against unexpected phishing attempts. 1Password said an unknown attacker gained access to an employee's corporate GitHub account and then used the access to malicious code to its backend services. - Iran-Aligned Volant Manticore Goes After Cyprus — An Iranian cyber espionage group known as Volant Manticore is targeting Cypriot entities as part of a sustained campaign designed to deliver malware families like KuboShell and the Homa Framework. Cyprus's deepening ties with Israel and its role as a hub for Western military operations in the region have likely made it an attractive target for Iranian threat actors, according to Check Point. Volant Manticore is likely an offshoot of the Iranian threat group MuddyWater, tasked primarily with spying on organizations in the country on behalf of Iran's Ministry of Intelligence and Security (MOIS). - North Korea-Linked PolinRider Poisons 1000s of GitHub Repositories — The North Korean threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads. The loader is designed to contact an Ethereum smart contract to fetch a destination address and then use it to retrieve next-stage payloads. Similar to campaigns that weaponize developer repositories and code packages, the attacks exploit developers' willingness to download, build, and run code assumed to be trustworthy. In this campaign, the malicious code is disguised as part of job-recruitment exercises for .NET developers. Such efforts, in turn, can turn routine development actions into infection vectors, potentially spreading malware and malicious code through the software supply chain. - OpenAI and Cisco Unveil Shirudo — OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. The AI upstart called the initiative a \"first step\" toward \"self-defending infrastructure\" that can adapt itself to new threats while the services continue to run and enable defenders to test and deploy fixes without any disruption. Shirudo is being pitched as a way for defenders to test temporary safeguards (aka shields) and check if they block behavior that exposes a vulnerability, while letting legitimate requests pass through. Once a shield is approved by an operator, it can be deployed without having to stop the service. - Hex Package Manager Warns of Security Incident — Hex, the package manager for Elixir and Erlang, said unknown threat actors exploited a critical security flaw (CVE-2026-129514, CVSS score: 10.0) to execute arbitrary commands on November 23, 2026. \"We blocked the traffic and deployed a fix within 20 minutes,\" Hex said. \"We found no evidence of unauthorized package modifications, database changes, or that the attacker maintained access to our systems. However, because database reads are not logged, we cannot rule out that the attacker accessed data stored in the database, including email addresses, password hashes, API key hashes, 2FA secrets, sessions, and audit logs.\" Between 6:16 and 6:29 p.m. on November 23, 2026, the attacker sent 69 malicious requests to hex.pm. Six of its web servers were affected. All hex.pm servers were replaced with a patched build that rejected these payloads by 6:30 p.m. that same day. The vulnerability is said to have been present in the registry's code since February 2016. ️🔥 Trending CVEs Bugs drop weekly, and the gap between a patch and an exploit is shrinking fast. These are the heavy hitters for the week: high-severity, widely used, or already being poked at in the wild. Check the list, patch what you have, and hit the ones marked urgent first — CVE-2026-124251 (WPIDE plugin), CVE-2026-82981 (WHMCS), CVE-2026-134401 (Google Chrome), CVE-2026-50691 (Microsoft Copilot), CVE-2026-130167, GHSA-9p7v-45m2-wxgj, GHSA-f2cw-9483-7vcp, GHSA-gx3v-3x3v-f8r5 (n8n), CVE-2026-131202, CVE-2026-131304, CVE-2026-131253, CVE-2026-131287, CVE-2026-76535 (Splunk), CVE-2026-86312 (Apache Solr), CVE-2026-120382 (Synology DSM), CVE-2026-119853 (Windows Remote Access API), CVE-2026-96805 (Elecbrakes), CVE-2026-134815 (simple-git), CVE-2026-133325 (Apache Tomcat), CVE-2026-123910, CVE-2026-123911, CVE-2026-123912, CVE-2026-123903 (Broadcom VMware), CVE-2026-129514 (Hex.pm), CVE-2026-129713 (Danfoss AK-SM 8xxA Series), CVE-2026-107904 (Joomla Easy File Uploader), CVE-2026-121481 (OpenSSL), CVE-2026-123168, CVE-2026-82319, CVE-2026-82315, CVE-2026-82316, CVE-2026-82320, CVE-2026-82321, CVE-2026-82322, CVE-2026-123172, CVE-2026-123167 (SolarWinds Serv-U), CVE-2026-130469, CVE-2026-130468, CVE-2026-130467, CVE-2026-130466, CVE-2026-130465 (Wireshark), CVE-2026-123266, CVE-2026-132877, CVE-2026-123253, CVE-2026-121357, CVE-2026-119579 (Adobe), CVE-2026-103782, CVE-2026-103788 (Dell Enterprise Sonic Distribution), CVE-2026-136834, CVE-2026-136835, CVE-2026-136836, CVE-2026-136837 (Jenkins), CVE-2026-76422, CVE-2026-76411, CVE-2026-76415, CVE-2026-76414, CVE-2026-76416, CVE-2026-76417, CVE-2026-76421, CVE-2026-76430, CVE-2026-76516, CVE-2026-76515 (ClamAV), CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324 (Mitel MiCollab), CVE-2026-103406 (HPE Juniper Session Smart Conductor and Session Smart Router), CVE-2026-120705, CVE-2026-129243, CVE-2026-129245, CVE-2026-120704, CVE-2026-129244, CVE-2026-129242 (GeoServer), CVE-2026-136716 (Drupal), CVE-2026-114508 (Laravel), CVE-2026-99362 aka NFS2ROOT (Linux kernel), CVE-2026-115557, CVE-2026-114952 (MySQL), CVE-2026-47501 aka ForgePtr (NVIDIA Linux GPU driver), CVE-2026-28336 (SolarWinds Dameware), CVE-2026-132802, CVE-2026-132803, CVE-2026-132804, CVE-2026-132805, CVE-2026-132806, CVE-2026-132807, CVE-2026-132808 (UniFi Access Application), GHSA-5x85-g4vc-gq53 (Cacti), GHSA-cfvg-5q96-8mhm (RabbitMQ), GHSA-7h7w-m82c-x2xg (RubyGems Registry), CVE-2026-133555 (db_connection), CVE-2026-130411 (flop), CVE-2026-124283 (Ash), an arbitrary command execution vulnerability in iTerm2, an one-click remote code execution vulnerability chain in Mattermost, and multiple vulnerabilities in Roundcube and Tanium. 🎥 Cybersecurity Webinars - 8 Million Security Events Reveal Why Attackers Can Hide Behind Tools You Already Trust → Attackers abuse legitimate IT tools to evade detection, but only about 12 in a million uses are malicious. Join this webinar to learn how to distinguish real threats from normal activity without drowning in alerts. - 6,000 Social Engineering Attacks Reveal Why MFA Still Fails to Stop Account Takeovers → AI-powered phishing and voice scams are evolving, while attackers exploit weaker authentication and recovery paths to bypass MFA. Join this webinar to uncover real attack techniques and learn how to prevent account takeovers. 📰 Around the Cyber World - A stock exchange in an African country was targeted by what appears to be an AI-assisted cyber attack. \"Attackers used a likely AI-authored toolkit to hunt for credentials at an African stock exchange and test them against systems close to its financial operations,\" Broadcom-owned Symantec said. \"At one point during the breach, 41 PowerShell modules ran under a webshell on an Internet Information Services (IIS) server in three minutes and twelve seconds, with a new module starting every few seconds.",
-   "summary": null,
-   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
-   "image_credit": "The Hacker News",
-   "image_link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
-  },
-  {
-   "id": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "day": "2026-11-30",
-   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "score": 0.6772,
-   "links": [
-    {
-     "publisher": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
-    }
-   ],
-   "cves": [
-    "CVE-2017-9841",
-    "CVE-2023-20198",
-    "CVE-2023-38646",
-    "CVE-2024-36401"
-   ],
-   "text": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a statement. \"Users should therefore be vigilant of forks that appear elsewhere and question their safety and reliability.\" Prior to its removal, the open-source project had over 1,300 forks and 7,400 stars on GitHub. However, other independent forks continue to remain accessible. Described as an AI-native cybersecurity tool, CyberStrikeAI is a Go-based platform that \"connects planning, execution, human oversight, evidence, and replay in one auditable workspace.\" \"Use CyberStrikeAI only on systems you own or are explicitly authorized to test,\" reads a warning message on the GitHub repository's README page. However, that has done little to stop bad actors from weaponizing the tool to automate intrusions at scale and within a short span of time. As recently as last week, cybersecurity agencies from Italy and Switzerland warned about automated cyber attacks targeting organizations using agentic tools like ARTEX, CyberStrikeAI, CAIRN, PentAGI, and DeepSeek Harness. \"During the observed campaigns, autonomous agents demonstrated the ability to conduct complex and persistent tasks to detect misconfigurations, correlate even low-impact vulnerabilities in complex attack chains, and dynamically adapt their operational modules, even writing malicious code in real time to evade endpoint defenses and conduct deep-level attacks,\" CSIRT Italia said. \"These capabilities allow attackers, even those with little structure, to achieve levels of effectiveness and scalability that are difficult to achieve in traditional cyber operations, the quality of which depends strictly on the skills of human operators and the resources available to them.\" The primary concern stems from the dual-use nature of these agentic offensive frameworks (AOFs), which can be used by defenders to identify vulnerabilities and by attackers to leverage the same loopholes to breach networks. The Swiss National Cyber Security Centre (NCSC) said the number of AI agents accessible via the internet has \"almost doubled\" since October 2026. Earlier this month, Russian cybersecurity company Kaspersky disclosed details of a campaign targeting organizations in the education sector in several countries across Africa and Latin America that involved the use of CyberStrikeAI for post-exploitation, allowing the attackers to escalate from reconnaissance to full domain compromise. \"A key feature of the scheme using the CyberStrikeAI framework is that the implant ceases to be a simple tool for executing the operator's commands,\" Kaspersky researchers Kirill Antonov, Vladislav Vlasov, and Dmitry Chizhmak said. \"Decisions are distributed across two levels: the operator defines the task in general terms, while the model determines how to execute it – specifically, which commands to send to the host and in what sequence. Thus, the strategic planning remains with the human, while the choice of technical steps is delegated to the model, and the implant executes the model's decisions.\" In another instance highlighted by Google-owned Wiz last week, CyberStrikeAI is said to have been used as the command-and-control (C2) and nervous system for a cloud intrusion that affected two Amazon Web Services (AWS) accounts and seven Amazon EKS clusters after gaining access through a stolen Terraform-runner session. The threat actors then leveraged the foothold to read the kubelet kubeconfig, create a privileged pod, and ultimately gain remote code execution on a Jenkins controller to spawn a reverse shell to the attacker's server. From there, a pod escape made it possible to place a userland rootkit on the nodes and eventually extract credentials and API keys. In addition, the attackers have been found to mine AI coding-assistant session histories for production single sign-on (SSO) credentials. Beyond cloud environments, threat actors have also integrated tools like ARTEX into existing intrusion workflows. In October 2026, Microsoft said it observed a Cambodia-based financially-motivated threat cluster dubbed Storm-3358 using ARTEX to scan systems connected to the public internet, exploit security flaws like anonymous file upload and server-side request forgery (SSRF), and install open-source remote access trojans (RATs). As of November 2026, state-sponsored actors from China and North Korea, as well as financially motivated hacking groups, such as Storm-0940, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon, have integrated ARTEX into their tradecraft for network reconnaissance, credential attacks, and web application exploitation \"Across campaigns, ARTEX has served as an orchestration layer for rapid, parallel reconnaissance and intrusion activity, enabling actors to turn exposed credentials or application weaknesses into broader access, persistence, and data theft,\" Cisco Talos said. \"Operators typically set the objective and provided limited direction, while agents adapted their approach to the target. The resulting behaviors vary by campaign and should not be treated as a single fixed playbook.\" What's more, CyberStrikeAI has emerged as one of the key tools observed on ARTEX-associated infrastructure, alongside PentAGI, ScopeSentry, VShell, Nessus, Interactsh, Acunetix, Fscan, Net Proxy Server (NPS), AdaptixC2, Mimikatz, Cobalt Strike, Gophish, and Chisel. Infrawatch, in a report published last week, said it detected more than 130 variants of ARTEX in the wild based on evidence gathered from 128 AI-assisted intrusions and across 8,105 hosts running AOFs. DeepSeek and Anthropic Claude are the most popular models used by the frameworks. ARTEX accounts for 51.4% of framework detections, followed by CyberStrikeAI at 19.7%, AntiFox at 11.9%, PentAGI at 8.7%, and ScopeWeaver at 3.1%. It's worth noting that both ScopeWeaver and AntiFox are derivatives of ARTEX. Similarly, statistics released by the Shadowserver Foundation show that the number of exposed AI attack framework instances globally touched a high of 4,262 as of November 23, 2026, before dropping to 3,805 on November 29, 2026. Of these, 775 instances are located in the U.S., 712 in China, 658 in Hong Kong, 236 in Singapore, and 210 in Germany. ARTEX accounts for nearly 61% of observed publicly exposed AOF instances, whereas PentestCode comes a distant second with 714 instances and CyberStrikeAI with 389 instances. However, it's worth emphasizing that not all identified servers may be used maliciously. \"Nearly nine in ten attacking IP addresses were fingerprinted as ARTEX Gateway,\" the Shadowserver Foundation said. \"CyberStrikeAI, Cairn, PentAGI and RedAmon made up the rest, with five IP addresses or fewer each.\" A third of the requests sent to its honeypot sensor network have been found to engage in general discovery. However, about one in ten IP addresses sent exploit or injection payloads, primarily for Metabase (CVE-2023-38646), PHPUnit (CVE-2017-9841), Cisco IOS XE (CVE-2023-20198), and GeoServer (CVE-2024-36401). The continued misuse in targeted and opportunistic campaigns prompted the original author of ARTEX to make the repository closed-source and cease public development. Now, ThreatBook, which also became the copyright holder of ARTEX last month, has made the decision to take CyberStrikeAI offline as well. \"We are seeing a growing number of offensive attack frameworks and real-world attacks that misuse these tools,\" Feng Xue, founder of ThreatBook, said in an X post. \"We strongly encourage all organizations to proactively use the best AI agents available to assess their exposures and weaknesses – before attackers do.\" The company said commercial versions of both ARTEX Pro and CyberStrikeAI Pro will be made available to verified enterprises via RedAgents.ai, its multi-AI-agent penetration testing platform, adding it \"reserves the right to immediately revoke access in the event of misuse.\" According to Palo Alto Networks Unit 42, more than 10 global campaigns carried out by different attackers have deployed autonomous AI agents to enhance their attacks between July and September 2026 after gaining initial access via web shells deployed through vulnerable web applications. These attacks have targeted a broad range of sectors, including government, logistics, hospitality, manufacturing, agriculture and education. While these agentic attacks do not demonstrate novel techniques, where they differ is in their speed, volume, and their ability to adapt their strategy or try out alternative approaches when failures occur. \"The campaigns still have limits,\" the Cloud Security Alliance (CSA) said. \"They rely mostly on known techniques, but use of vulnerability discovery and exploitation has been observed, including in third-party software. Reconnaissance is noisy and easy to detect.\" \"While deception is reportedly useful against these attacks, expect current techniques to lose effectiveness as frameworks adapt. Design deception to change in step with AOFs. For example, recent research showed that routing ARTEX to an isolated shadow copy cut successful compromises from 50% to 0%. The exploit still worked on the shadow copy in about half the runs, so the attack was redirected, not stopped.\" The U.K.'s National Cyber Security Centre (NCSC) has also come to a similar conclusion about current AOFs, describing them as noisy and easier to detect owing to the fact that they prioritize speed over stealth tactics. \"They trade stealth for speed, generate a lot of traffic, and will interact with almost anything they find, which makes them easier to detect,\" the NCSC said in an eight-point guidance issued last week. \"This may not always be the case if futur",
-   "summary": "Shadowserver Foundation reported 4,262 exposed AI attack framework instances globally as of November 23, 2026, dropping to 3,805 by November 29, with ARTEX accounting for nearly 61% and CyberStrikeAI for 389 instances; ThreatBook discontinued the open-source CyberStrikeAI platform following widespread abuse by threat actors to automate intrusions, credential theft, and cloud intrusions, and warned users to avoid unverified forks. Fix: ThreatBook will make commercial versions of ARTEX Pro and CyberStrikeAI Pro available exclusively to verified enterprises via RedAgents.ai and reserves the right to immediately revoke access in the event of misuse.",
-   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg",
-   "image_credit": "The Hacker News",
-   "image_link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "day": "2026-11-30",
-   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-   "score": 0.6153,
-   "links": [
-    {
-     "publisher": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
-    }
-   ],
-   "cves": [
-    "CVE-2025-55182"
-   ],
-   "text": "Unpatched Node.js servers have been targeted in a campaign dubbed 'React2Keys' that stole more than 50,000 credentials from at least 19,000 hosts at 400 organizations. AI tools automated the activity and leveraged the critical React2Shell (CVE-2025-55182) remote code execution vulnerability. Researchers at CloudSEK uncovered the React2Keys campaign after gaining access to the attacker’s infrastructure and mapping its full activity. The researchers recovered a massive, 1.9-million-line exfiltration log, per-victim data, and a toolkit comprising over 900,000 files. React2Shell is a critical flaw in React Server Components that lets remote attackers run code on vulnerable servers, including those hosting Next.js applications, without authenticating. China-linked hackers began exploiting it within hours of its disclosure in December 2025. Since then, it has also been leveraged in ransomware, botnet, and cryptomining attacks, as well as in automated credential theft. CloudSEK identified a ten-day campaign running from November 9 to 19, during which attackers stole a broad range of cloud credentials, AI service tokens, API keys, and database access credentials. The attacker used newly issued TLS certificates to find targets, then harvested secrets from compromised servers. The scanner flagged roughly 3% of the unique domains it checked as likely running Next.js. “The actor polls six public Certificate Transparency logs (CT Logs) every three minutes, so a new TLS certificate can become a scan target within minutes of deployment,” CloudSEK notes. “Domains are deduplicated by registrable domain, then fingerprinted for Next.js from a previously compromised server's own network. Only about 3% pass.” In some cases, the operation reached beyond the initial hosts and accessed cloud identities, databases, Git repositories, and secrets managers. According to CloudSEK, the attacker targeted the following secrets: - AWS access keys and temporary session credentials - Azure managed-identity tokens - Google Cloud service-account keys - Anthropic, OpenAI, and Google Gemini API keys - Claude Code OAuth tokens - GitHub access tokens - PostgreSQL, Redis, and MongoDB credentials - Cryptocurrency exchange API keys and wallet private keys After getting the secrets, the attacker checked their validity status and ranked them by their estimated value, flagging crypto credentials that could be used to move funds. The hacker used multiple AI services and tools, each assigned an operational role in the key validation phase. For example, OpenRouter was used to test stolen API keys against four Claude models, Azure AI Foundry to check access to Claude deployments, and Gemini to verify stolen Google API keys. The attacker also leveraged stolen Claude Code OAuth tokens to run AI requests billed to victims, the researchers say. CloudSEK also found that the attacker planted an SSH key on compromised environments for persistent access and used stolen cloud credentials to expand their scanning. CloudSEK recommends that companies patch affected systems, rotate exposed credentials, audit cloud identity and AI-platform usage, and check for unauthorized SSH keys. Stolen credentials and planted SSH access can remain usable after the flaw is patched, so additional action is required to revoke exposed secrets and remove SSH keys from compromised environments. An online tool from CloudSEK can help organizations check their exposure to the React2Shell campaign. Uncover email threats your existing defenses may miss. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Start your free email security scan.",
-   "summary": "Ad CloudSEK researchers uncovered the React2Keys campaign, which exploited the critical React2Shell vulnerability (CVE-2025-55182) to steal credentials and secrets from 400 organizations using AI-automated credential harvesting and validation. The attackers leveraged newly issued TLS certificates to scan for Next.js servers, exfiltrated cloud credentials, AI service tokens, and cryptocurrency keys, and planted SSH keys for persistent access across compromised environments. Fix: CloudSEK recommends patching affected systems, rotating all exposed credentials, auditing cloud and AI platform usage, and removing unauthorized SSH keys from compromised environments, as the vulnerability patch alone does not revoke already-stolen secrets or planted access.",
-   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/11/30/keys.jpg",
-   "image_credit": "BleepingComputer",
-   "image_link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "day": "2026-11-30",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "score": 0.4204,
-   "links": [
-    {
-     "publisher": "CISA",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    }
-   ],
-   "cves": [
-    "CVE-2026-125160",
-    "CVE-2026-61500"
-   ],
-   "text": "CISA Adds Two Known Exploited Vulnerabilities to Catalog CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. - CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability - CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance. This product is provided subject to this Notification and this Privacy & Use policy.",
-   "summary": "CISA added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation: CVE-2026-61500, a Rejetto HTTP File Server (HFS) cryptographically weak pseudo-random number generator vulnerability, and CVE-2026-125160, a TYPO3 CMS information disclosure vulnerability. These vulnerabilities pose significant risks to the federal enterprise and are frequent attack vectors for malicious cyber actors. Binding Operational Directive 26-04 requires federal agencies to prioritize rapid remediation of KEV Catalog vulnerabilities on publicly exposed assets and establish expectations for checking prior compromise before patching.",
-   "image_url": null,
-   "image_credit": null,
-   "image_link": null
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "day": "2026-11-30",
-   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "score": 0.419,
-   "links": [
-    {
-     "publisher": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
-    }
-   ],
-   "cves": [
-    "CVE-2026-125812"
-   ],
-   "text": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. WP Rocket is a paid WordPress plugin that improves website performance through page caching, CSS optimization, and lazy-loading images. According to its developer, WP Media, the plugin is used on more than 5.6 million sites by 394,000 customers. CVE-2026-125812 is caused by insufficient validation of data sent to a public endpoint, allowing unauthenticated attackers to write and run PHP code downloaded from an external source. The flaw impacts WP Rocket versions before 3.24.2, when the ‘LazyLoad for CSS background images’ or ‘Host Fonts Locally’ options are enabled. However, both are inactive by default. WP Media released fixes for the vulnerability on November 19 and published an advisory over the weekend, urging users to upgrade to version 3.24.2 or later. WordPress security firm Patchstack observed the first low-scale, manual exploitation attempts on November 25 at 15:27 UTC, the activity escalating to fully automated campaigns the following day. The researchers report that the attacks targeted both vulnerable features, sometimes in the same request, to deploy the exploit when either option is active on the target site. “Attackers use both feature paths, sometimes in one request, so that whichever feature a site has enabled, one of them fires,” Patchstack says. “They host their payloads on bare IP addresses, wildcard DNS names such as nip.io, temporary trycloudflare.com tunnels, and other WordPress sites that are likely compromised.” Users who cannot install the latest version of WP Rocket at this time should turn off LazyLoad for CSS background images and Self-host Google Fonts via WP Rocket > Page Optimization > Image & Media > Media tab. The vendor also shared a helper plugin to help those managing multiple websites mitigate the exploitation risk across them all. Patchstack also listed attacker IP addresses that website owners should put in a blocklist now. Updating to a safe version does not remove previously planted files, so website administrators who ran the vulnerable version with either option that opens an exploitation path should review their logs for suspicious requests and outbound connections. Patchstack warns that large-scale, automated attacks are already happening, as its security platform blocked more than 25,000 malicious requests from multiple attackers. Uncover email threats your existing defenses may miss. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Start your free email security scan.",
-   "summary": "Hackers are actively exploiting CVE-2026-125812, a critical flaw in the WP Rocket caching plugin that allows unauthenticated attackers to execute arbitrary PHP code on WordPress sites. The vulnerability affects WP Rocket versions before 3.24.2 when 'LazyLoad for CSS background images' or 'Host Fonts Locally' options are enabled, and exploitation has escalated to fully automated campaigns targeting both features. WP Media released fixes on November 19, urging users to upgrade to version 3.24.2 or later.",
-   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/11/30/wordpressrockets.jpg",
-   "image_credit": "BleepingComputer",
-   "image_link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
-  },
-  {
-   "id": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "day": "2026-11-30",
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "score": 0.3772,
-   "links": [
-    {
-     "publisher": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
-    }
-   ],
-   "cves": [
-    "CVE-2022-37026",
-    "CVE-2025-32433",
-    "CVE-2026-124286",
-    "CVE-2026-55953",
-    "CVE-2026-89422"
-   ],
-   "text": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a TLS 1.2 handshake for example an ECDHE_RSA cipher suite when a malicious server sends no Certificate message and an unsigned ServerKeyExchange (that is, anonymous ECDH presented as an authenticated suite),\" the maintainers said in an advisory released last week. Security researcher Philip Calvin has been credited with discovering and reporting the flaw. It affects the following versions - - OTP >= 17.0 (Fixed in 29.0.3, 28.5.0.9, 27.3.4.14) - ssl >= 5.3.4 (Fixed in 11.7.3, 11.6.0.8, 11.2.12.10) Successful exploitation of CVE-2026-124286 can allow an attacker to trigger the flaw, bypass crucial authentication checks, and negotiate a TLS 1.2 handshake without sending a digital certificate to prove its identity. As a result, a client incorrectly accepts the connection as authenticated. An attacker in an adversary-in-the-middle (AitM) position could therefore impersonate a legitimate server to an affected client, and read and modify all traffic, even when the client is configured for full server authentication. The flaw impacts Erlang applications acting as TLS clients. As workarounds, it's recommended to use TLS-1.3 only. TLS 1.3 connections are not affected. \"As a last resort, a client that must use TLS 1.2 and cannot yet take the fix can offer only static RSA key transport suites, which have no ServerKeyExchange and so are not subject to the unsigned-SKX bypass,\" Erlang said. However, this option is discouraged because static RSA does not provide forward secrecy and many servers no longer support these cipher suites, causing the TLS handshakes to fail. It's essential that users move to a patched release, or restrict the client to TLS 1.3. Over the last year, four critical-severity flaws in Erlang/OTP have been addressed, including CVE-2025-32433 (CVSS score: 10.0), CVE-2022-37026 (CVSS score: 9.8), CVE-2026-55953 (CVSS score: 9.1), and CVE-2026-89422 (CVSS score: 9.3). Following public disclosure of CVE-2025-32433, the vulnerability came under active exploitation in the wild in attacks targeting healthcare, agriculture, media and entertainment, and high technology sectors in the U.S., Canada, Brazil, India, and Australia to deliver reverse shells.",
-   "summary": "A critical TLS vulnerability (CVE-2026-124286) in Erlang/OTP allows attackers to impersonate legitimate HTTPS/TLS servers and intercept encrypted traffic by exploiting a flaw in the TLS 1.2 handshake where a malicious server sends no Certificate message and an unsigned ServerKeyExchange. The flaw affects OTP versions >= 17.0 and ssl >= 5.3.4, with patched releases available in 29.0.3, 28.5.0.9, 27.3.4.14 for OTP and 11.7.3, 11.6.0.8, 11.2.12.10 for ssl. Fix: Users should upgrade to a patched release or restrict TLS clients to TLS 1.3, as TLS 1.3 connections are not affected; as a last resort for TLS 1.2, offering only static RSA key transport suites can bypass the issue but is discouraged due to lack of forward secrecy and server support issues.",
-   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
-   "image_credit": "The Hacker News",
-   "image_link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-   "day": "2026-11-30",
-   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-   "score": 0.36,
-   "links": [
-    {
-     "publisher": "CISA",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
-    }
-   ],
-   "cves": [],
-   "text": "Defending Against Malicious Use of Agentic Offensive Frameworks Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. Actions to Take AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued. Organizations should continue to apply defense-in-depth principles, which are even more important as cyber threat actors expand their reach. CISA urges organizations to immediately take the following actions to help defend their networks: Reduce Exposure - Limit internet-facing assets. Implement compensating controls where it is not feasible to remove internet exposure. See CISA’s Internet Exposure Reduction Guidance. - Implement effective patch management. Apply security updates promptly and prioritize the highest-risk vulnerabilities. If patching is not immediately feasible, consider removing the asset or implementing compensating controls. - For a framework to prioritize remediation, see CISA’s Binding Operational Directive (BOD) 26-04 and associated implementation guidance. - Adopt phishing-resistant multifactor authentication (MFA) and eliminate legacy authentication methods. - Use principles of least privilege. Verify that accounts, roles, and processes operate with the minimum permissions necessary. - Give public-facing appliances and service principals access only to the internal resources they need to perform their assigned functions. - Segment networks. Implement physical or logical boundaries within networks to limit the impact of compromise. Enhance Detection Capabilities - Collect and offload logs. Centralize security and operational logs in a separate security information and event management (SIEM) platform that network defenders monitor and protect from tampering. - Improve detections for automated intrusions. Monitor for high-volume bursts of activity and disabled security tools consistent with AOF-enabled compromise. - Examine outgoing network traffic for activity that deviates from a system’s normal operations as AOFs may connect to external services while exploiting vulnerabilities or exfiltrating data. Develop and Practice Incident Response Plans - Create and rehearse incident response plans. Develop and regularly exercise incident response playbooks for AOF-enabled incidents, including public-facing exploitation, identity compromise, API authorization abuse, and exposure of secrets or credentials. - Identify system owners. Designate authorized users to perform preapproved and tested containment actions during an incident. - Practice forensic collection procedures. Ensure teams can rapidly preserve forensic evidence across major enterprise platforms. Validate processes for collecting support bundles, disk images, files, and memory captures. Resources CISA urges network defenders to review the following resources and apply necessary updates: - FBI Flash: Threat Overview of ARTEX Autonomous Penetration Testing Framework - Canadian Centre for Cyber Security (Cyber Centre) Cybersecurity Advisory: Cyber threat actors increasingly use automated and ai-enabled tools in cyber attacks - United Kingdom National Cyber Security Centre’s (NCSC-UK) Alert: Familiar weaknesses, exploited faster: defending against agentic cyber attacks - Google blog: ARTEX and Friends: Enter Agentic Offensive Frameworks - Microsoft blog: ARTEX abuse expands as cybercriminals target financial sector - CISA, FBI, and international partners guidance: Communicating Under Pressure: Best Practices for Service Providers Disclaimer The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any reference to specific commercial entities, products, processes, or services by service mark, trademark, manufacturer, or otherwise, does not constitute or imply endorsement, recommendation, or favoring by CISA. Acknowledgements The Canadian Centre for Cyber Security (Cyber Centre) contributed to this Alert. This product is provided subject to this Notification and this Privacy & Use policy.",
-   "summary": "Agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI are being used by cyber threat actors to automate and scale intrusions at greater speed and volume, targeting Federal Civilian Executive Branch agencies, state and local governments, and critical infrastructure across the United States. AOFs do not change the underlying tactics, techniques, and procedures or the vulnerabilities targeted, but enable actors to pursue more attack paths against more organizations.",
-   "image_url": null,
-   "image_credit": null,
-   "image_link": null
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "day": "2026-11-30",
-   "title": "Turnitin confirms student data exposed in education platform breach",
-   "score": 0.28,
-   "links": [
-    {
-     "publisher": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
-    }
-   ],
-   "cves": [],
-   "text": "Education technology company Turnitin has issued an update on last week’s cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. The company has determined that the access extends to systems supporting Similarity, SimCheck, iThenticate, and Turnitin Feedback Studio. Turnitin disclosed the incident on November 23, when it told users it had activated incident response plans after detecting unauthorized activity on its network. The company's response affected customer-facing systems, disrupting operations between October 14 and 15. Turnitin is a major education technology firm with a global presence, serving 16,000 educational institutes across 185 countries and roughly 71 million students. Its November 23 breach notification did not share many details about the incident or whether any data was accessed or stolen. However, the latest update earlier today notes that potentially exposed data is limited to names and email addresses. “Across affected institutions, it may include Turnitin account information for Turnitin integrity product(s), including names and email addresses for a subset of users,” stated Chris Caren, the company CEO. “We currently have no indication that student submissions, including papers, were accessed. ExamSoft, Gradescope, LiftUpp and ProctorExam were not impacted.” The company also said it identified the vulnerabilities leveraged in the attack and addressed them, noting that its systems are now safe to use and fully available. Turnitin reminded users that its customer-facing platforms do not collect government identification credentials or institutional financial data. It also clarified that ExamSoft, Gradescope, LiftUpp, and ProctorExam were unaffected by the cyber incident. The company has engaged Kroll to assist with the investigation and will send each affected institution a formal notice containing specific findings by December 14. Organizations and institutions will then have until January 8, 2027, to decide whether to ask Turnitin to notify affected individuals on their behalf or do it themselves. The company did not specify exactly when notifications will be sent to affected individuals or what the total number of impacted users is. BleepingComputer has contacted Turnitin to ask for more details about the incident, and a company representative said they had no additional information they could share. Uncover email threats your existing defenses may miss. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Start your free email security scan.",
-   "summary": "Turnitin confirmed a cyberattack between October 1 and November 23 that gained unauthorized access to systems supporting Similarity, SimCheck, iThenticate, and Turnitin Feedback Studio. The company stated that potentially exposed data is limited to names and email addresses for a subset of users, with no indication that student submissions or papers were accessed. Turnitin identified and addressed the vulnerabilities leveraged in the attack, noting its systems are now safe and fully available. Fix: The company identified and patched the vulnerabilities exploited in the attack, and its systems are now safe to use and fully available.",
-   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/11/30/turnitin.jpg",
-   "image_credit": "BleepingComputer",
-   "image_link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "day": "2026-11-30",
-   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "score": 0.28,
-   "links": [
-    {
-     "publisher": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
-    }
-   ],
-   "cves": [],
-   "text": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. According to the company, hackers accessed Bazaarvoice's systems between October 15 and 22 and obtained information belonging to customers who had placed orders through its online store. The set of exposed details varies per individual, but it may include one or more of the following data types: - Names - Email addresses - Order numbers - Order values dm noted that no account passwords or payment details were exposed, and sensitive information about ordered products remains unaffected. The retailer emphasized that its systems were not attacked and that it learned about the incident on the night of November 28. dm (dm-drogerie markt) is a major German drugstore chain that operates 4,240 stores across 14 European countries, including 2,180 in Germany. The company employs more than 100,000 people and, in 2025/2026, reported €21 billion in sales. Bazaarvoice is an Austin, Texas-based software company that helps more than 13,000 brands and retailers manage and share customer ratings, reviews, photos, and videos across shopping websites. Among its clients are Walmart, ASDA, and L’Oréal. “The incident extends beyond dm in Germany and also affects customers of dm subsidiaries in other countries,” dm said in a statement over the weekend. For Germany, only customer first names were exposed, while for Austria and the Czech Republic, the exposed information also includes last names. dm said it asked Bazaarvoice to share full details of what happened. The service provider assured that it blocked unauthorized access to its systems and was working with cybersecurity specialists to investigate the incident. dm said it currently has no indications that the exposed data has been misused, but advised customers to treat incoming communications with elevated caution and never share their passwords or payment details with anyone. The company said it is also considering filing a criminal complaint against those responsible. Bazaarvoice has not published any announcements on the incident, so it’s unclear how many of its customers this incident impacts. BleepingComputer has contacted Bazaarvoice to learn more about the scope of the incident, but we are still waiting for a response. Apart from dm, another company that independently disclosed impact from the Bazaarvoice breach is New Zealand electronics retailer Noel Leeming, which published a related announcement today. The company identified the stolen data as names, email addresses, order numbers, amounts paid, and partial IP addresses, while noting that passwords, delivery addresses, and payment details were unaffected. Uncover email threats your existing defenses may miss. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Start your free email security scan.",
-   "summary": null,
-   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/11/30/dm.jpg",
-   "image_credit": "BleepingComputer",
-   "image_link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
-  },
-  {
-   "id": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-   "day": "2026-11-30",
-   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-   "score": 0.28,
-   "links": [
-    {
-     "publisher": "SecurityWeek",
-     "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
-    }
-   ],
-   "cves": [],
-   "text": "Swiss cloud storage provider pCloud is notifying users of unauthorized login attempts targeting their pCloud Pass accounts. A cross-platform password manager, pCloud Pass relies on zero-knowledge encryption to store users’ passwords, credit card information, and notes. Late last week, multiple users complained on Reddit about receiving email notifications from pCloud Pass that new devices were connected to their accounts. The emails mentioned a device named ‘pd’ and pCloud IP addresses. Several Reddit users pointed out that the notifications they received indicated successful login attempts, despite using two-factor authentication. However, they also noted that no suspicious devices were added to their accounts. pCloud responded on the same Reddit threads, saying that pCloud Pass was targeted in a cyberattack that was quickly contained. “Unfortunately, a small number of pCloud Pass user email addresses were exposed, and login attempts were made. Our system sends a notification automatically to each of these addresses,” the company said. In a subsequent notification to users, pCloud confirmed that attackers could access email addresses and fully encrypted copies of pCloud Pass data. The company stressed that the encrypted information remains unreadable without users’ master passwords, which were not compromised. According to the company, the attack only targeted pCloud Pass and no other pCloud Cloud Storage services were affected. The company urged users to be alert for potential phishing attempts impersonating pCloud. pCloud’s statement also mentioned the growing role of AI in vulnerability discovery and exploitation. “With the advancement of AI, vulnerabilities in the software that every online service relies upon (such as operating systems, programming languages, and libraries) are being discovered faster than ever – sometimes even before the developers themselves identify them and release a fix,” the company said. Related: 1Password Breach Exposes Customer Data, Internal Source Code Related: Boston Scientific Data Breach Exposes 177,000 People Related: 100,000 Potentially Impacted by Colorado Data Breach Related: FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-   "summary": null,
-   "image_url": "https://www.securityweek.com/wp-content/uploads/2026/09/cloud-load-balancer-Netscaler-application-delivery.jpeg",
-   "image_credit": "SecurityWeek",
-   "image_link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
-  },
   {
    "id": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
    "day": "2026-12-02",
@@ -1206,6 +993,283 @@
    "image_url": "https://www.bleepstatic.com/content/hl-images/2026/12/06/ArtexPot_hacks_ARTEX_AI.png",
    "image_credit": "BleepingComputer",
    "image_link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+  },
+  {
+   "id": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "day": "2026-12-07",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "score": 0.8865,
+   "links": [
+    {
+     "publisher": "CISA",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+    },
+    {
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+    },
+    {
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    },
+    {
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    },
+    {
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    }
+   ],
+   "cves": [
+    "CVE-2025-54510",
+    "CVE-2026-121229",
+    "CVE-2026-124286",
+    "CVE-2026-124827",
+    "CVE-2026-125690",
+    "CVE-2026-125812",
+    "CVE-2026-125958",
+    "CVE-2026-127148",
+    "CVE-2026-133468",
+    "CVE-2026-136706",
+    "CVE-2026-136858",
+    "CVE-2026-136998",
+    "CVE-2026-137285",
+    "CVE-2026-137286",
+    "CVE-2026-137287",
+    "CVE-2026-137288",
+    "CVE-2026-137289",
+    "CVE-2026-137290",
+    "CVE-2026-137291",
+    "CVE-2026-137292",
+    "CVE-2026-137293",
+    "CVE-2026-137294",
+    "CVE-2026-137295",
+    "CVE-2026-137296",
+    "CVE-2026-137297",
+    "CVE-2026-137330",
+    "CVE-2026-137843",
+    "CVE-2026-139281",
+    "CVE-2026-139934",
+    "CVE-2026-141380",
+    "CVE-2026-141687",
+    "CVE-2026-141690",
+    "CVE-2026-141711",
+    "CVE-2026-141722",
+    "CVE-2026-141728",
+    "CVE-2026-141751",
+    "CVE-2026-141764",
+    "CVE-2026-141839",
+    "CVE-2026-141840",
+    "CVE-2026-141847",
+    "CVE-2026-141857",
+    "CVE-2026-141877",
+    "CVE-2026-141896",
+    "CVE-2026-141903",
+    "CVE-2026-144337",
+    "CVE-2026-145693",
+    "CVE-2026-42897",
+    "CVE-2026-45530",
+    "CVE-2026-47496",
+    "CVE-2026-47501"
+   ],
+   "text": "CISA Adds One Known Exploited Vulnerability to Catalog CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. - CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance. This product is provided subject to this Notification and this Privacy & Use policy.",
+   "summary": null,
+   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg",
+   "image_credit": "The Hacker News",
+   "image_link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "day": "2026-12-07",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "score": 0.4362,
+   "links": [
+    {
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+    }
+   ],
+   "cves": [
+    "CVE-2026-119618",
+    "CVE-2026-129448",
+    "CVE-2026-129817",
+    "CVE-2026-90436"
+   ],
+   "text": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed, thereby allowing a bad actor to perform unauthorized operations. This issue affects all versions of Apache Submarine. Security researcher Gjoko Krstic has been acknowledged for discovering and reporting the flaw. Because the project has been fully retired and moved to the Apache Attic as of July 2024, there are no plans to release a patch to address the vulnerability. Apache Submarine was designed to help data scientists develop, train, manage, and deploy machine learning workloads on Kubernetes and Apache Hadoop YARN. It also supported machine learning frameworks like TensorFlow, PyTorch, and MXNet. Users are recommended to restrict publicly accessible instances to trusted users, audit API logs for signs of suspicious activity, and consider moving to an alternative like Kubeflow, MLflow, Ray, or KServe. The development comes as Apache project maintainers released fixes for a critical flaw in the mod_http2 module of the Apache HTTP Server (CVE-2026-119618, CVSS score: 9.8) that could allow attackers to achieve unauthenticated remote code execution on any server with HTTP/2 enabled and lead to full server compromise. Over the past month, two other critical vulnerabilities impacting Apache Axis (CVE-2026-90436, CVSS score: 9.8) and Apache Roller (CVE-2026-129448, CVSS score: 9.8) have come under active exploitation.",
+   "summary": "Apache disclosed a critical unpatched flaw in Submarine, tracked as CVE-2026-129817, with a CVSS score of 9.8. The vulnerability involves improper authentication that allows bypassing API authorization rules, enabling unauthorized operations, and affects all versions of the retired machine learning platform. Security researcher Gjoko Krstic discovered the flaw, and since the project was fully retired and moved to the Apache Attic in July 2024, no patch will be released; users are advised to restrict publicly accessible instances to trusted users, audit API logs for suspicious activity, and consider migrating to alternatives like Kubeflow, MLflow, Ray, or KServe. Fix: Restrict publicly accessible Submarine instances to trusted users, audit API logs for suspicious activity, and consider migrating to an alternative such as Kubeflow, MLflow, Ray, or KServe.",
+   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+   "image_credit": "The Hacker News",
+   "image_link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "day": "2026-12-07",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "score": 0.3894,
+   "links": [
+    {
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    }
+   ],
+   "cves": [
+    "CVE-2026-52910"
+   ],
+   "text": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution widely used in enterprise environments. \"The threat actor adapted to each environment in real time and executed at machine speed,\" the cybersecurity company said in a technical report published today. \"By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host. This is largely due to the attacker leveraging a human-guided LLM agent to rapidly execute commands and improve across each successive intrusion.\" The attacks have been found to target a U.S. logistics company, a multinational insurance company, and a U.S. insurance company. Although the exact initial exploit vector used in these intrusions has not been directly observed, evidence points to a Spring Expression Language (SpEL) injection vulnerability in Apereo CAS that was patched in September 2026. The fact that it has no assigned CVE identifier might have complicated patch management efforts, especially given the severity of the flaw and its ability to facilitate unauthenticated command execution on a CAS server simply by sending a crafted theme header to the public login endpoint without requiring any credentials, secrets, user interaction, optional CAS modules, writable files, or outbound connection. \"The issue addressed here is not tied or connected to a specific feature or extension of the CAS software, and ultimately will lead to remote code execution attempts,\" the project maintainers said in a community blog post in September 2026. \"While the affected area largely has to do with UI, the specific nature of the issue has nothing to do with whether the CAS deployment has customized the user interface or runs with a custom theme. You are affected if you simply run CAS.\" Following successful exploitation, the attacker is said to have conducted credential harvesting and attempted lateral movement, actions that are consistent with initial access broker (IAB) operations that typically serve as precursors for ransomware attacks. Some of the notable post-exploitation actions observed against the three targets are listed below - - Establish a reverse shell to download a custom Java toolkit to harvest credentials. - Unsuccessfully attempt a Linux kernel local privilege escalation (LPE) and container escape by exploiting CVE-2026-52910. - Exfiltrate about 9,000 TOTP seeds from the Oracle multi-factor authentication (MFA) database, Kerberos keytabs, SAML signing keys, and OAuth/JWT signing material. - Implant an attacker-controlled SSH key with the name \"root@blackfyre\" into the authorized_keys file. - Use an SSH reverse tunnel and a Python TLS proxy in an attempt to establish a reverse tunnel to 84.75.40[.]95. - Run a cleanup command to terminate processes, remove the added SSH key, and delete malicious Python scripts. - Conduct Lightweight Directory Access Protocol (LDAP) exploration and Active Directory (AD) reconnaissance. - Search for credentials on mounted NFS such as properties files, SQL dumps, and configuration files. - Attempt to login on VMware vCenter via REST API. Besides adapting quickly to the target environment, the activity has been characterized by pauses ranging from eight to 21 minutes between bursts of activity, indicating manual intervention at key stages of the attack life cycle. This assessment is based on three factors - - Use of exfiltrated data to inform subsequent attack steps. - Strategic transitions from one attack phase to the next. - Building and debugging scripts and tools following failures. \"Additionally, the activity in the first case, targeting a U.S. logistics company, included the Linux command clear before major phase transitions, indicating an operator was following a live terminal during the attack,\" CrowdStrike said. \"What's more, each successive intrusion appeared more refined than the last. The attacks became more precise and exhibited increasingly complex capabilities each time, suggesting the threat actor used a skill harness or setup designed to continuously learn from one attack to the next to streamline the agent.\" The use of living-off-the-land (LotL) tactics to evade detection, coupled with short dwell times and high-velocity agentic execution, represents a challenge to defenders, not only narrowing the response window, but also impede attribution efforts. It's suspected that the attacker likely has used models such as dealignai/MiMo-V2.6-Flash-RL-UNCENSORED or Zhipu AI's GLM-5.3, based on the high level of command complexity and the absence of refusal or safety leakage. The activity has not been attributed to any known threat actor or group. \"While a few language artifacts suggest a Turkish-speaking operator, analysis of the activity’s time frame indicates the threat actor operated in a time zone between UTC+7 and UTC+10 (or even UTC-8 to UTC-6) and worked on Monday, Friday, and Sunday outside of standard Turkish business hours,\" CrowdStrike said. \"This activity overall demonstrates how AI tooling is currently enabling threat actors to rapidly improve their operations in real time, in scope and quality.\"",
+   "summary": "Apereo CAS servers were breached via an unauthenticated Spring Expression Language (SpEL) injection vulnerability, allowing remote code execution through a crafted theme header on the public login endpoint. A LLM-assisted threat actor exploited the flaw between October 4–9, 2026, targeting a U.S. logistics firm, a multinational insurance company, and a U.S. insurance company, ultimately exfiltrating roughly 9,000 MFA secrets, SSH keys, and cryptographic material. Fix: Apereo CAS patched the SpEL injection vulnerability in September 2026; users should apply the update immediately to prevent unauthenticated remote code execution.",
+   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
+   "image_credit": "The Hacker News",
+   "image_link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+  },
+  {
+   "id": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "day": "2026-12-07",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "score": 0.3429,
+   "links": [
+    {
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+    }
+   ],
+   "cves": [
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+   ],
+   "text": "Threat actors have been exploiting two critical-severity vulnerabilities in Ping Identity PingIDM (formerly ForgeRock Identity Management), the US cybersecurity agency CISA warns. The PingIDM platform is used for identity management across user account lifecycles, and synchronization, reconciliation, and governance across databases, directories, and external systems. Tracked as CVE-2026-80325 and CVE-2026-80326 (CVSS score of 9.3), the two flaws could allow attackers to execute arbitrary scripts and elevate their privileges, respectively. CVE-2026-80325 is described as an incorrect permission assignment for a critical resource issue that could allow authenticated attackers to execute arbitrary scripts on the IDM server via policy object validation. Successful exploitation of the bug could allow attackers to take control of the vulnerable application. PingIDM versions 7.3.x through 8.1.x are affected. “New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update,” reads an NVD entry. CVE-2026-80326 is an improper preservation of permissions vulnerability that lower-privileged attackers could exploit via managed object copying to bypass field-level access controls. An attacker could exploit the flaw to elevate privileges and potentially take control over the application. The bug impacts all PingIDM releases since 7.0.0, ENISA notes in its European Union Vulnerability Database (EUVD) entry. CISA added both vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on Friday, urging federal agencies to patch them within three days, as mandated by BOD 26-04. It also requires them to perform forensic triage to identify prior compromise. The two CVEs were added to CISA KEV days after their public disclosure, but no details on their exploitation have been released. Organizations are advised to review the KEV catalog and Ping Identity’s customer advisory (requires login), apply the necessary fixes, and perform the recommended configuration update. Related: Microsoft Warns of Exploited Exchange Zero-Day Related: JetBrains TeamCity Vulnerability Exploited One Day After Disclosure Related: HPE Patches Critical Flaws in Central On-Premises Platform Related: Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "summary": "Critical PingIDM vulnerabilities CVE-2026-80325 and CVE-2026-80326 are being actively exploited in attacks. CVE-2026-80325 allows authenticated attackers to execute arbitrary scripts via policy object validation, while CVE-2026-80326 lets lower-privileged attackers bypass access controls and elevate privileges. Both flaws affect multiple PingIDM versions, and CISA has added them to its Known Exploited Vulnerabilities catalog, urging federal agencies to patch within three days and perform forensic triage.",
+   "image_url": "https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg",
+   "image_credit": "SecurityWeek",
+   "image_link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "day": "2026-12-07",
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "score": 0.28,
+   "links": [
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    }
+   ],
+   "cves": [],
+   "text": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. The incident occurred in the early hours of December 6, and after identifying it, the company ran a full system verification and started assessing the impact on business performance. LG Energy Solution is the world's third-largest electric vehicle battery manufacturer and the largest non-Chinese battery maker in the sector, supplying major automakers including Toyota, Tesla, General Motors, Hyundai, and Volkswagen. The company employs over 32,000 people, operates production facilities in six countries, and reported annual revenue of $16 billion in 2025. According to a DART (Data Analysis, Retrieval and Transfer System) filing, South Korea's official electronic corporate disclosure system, operated by the Financial Supervisory Service (FSS), the incident impacts 32.4% of the firm’s current revenue. However, this percentage applies only to South Korea-based operations, with the filing specifically mentioning Ochang Plants 1 and 2, so the total worldwide impact is higher. The company also operates production facilities in the United States, China, Poland, and Canada, and the operational suspension covers all overseas units as well. “Following the detection of an external cyberattack in the early hours of December 6, 2026, production activities were suspended as a result of a preemptive shutdown of network systems to prevent further spread of damage,” reads LG's DART filing. “Security verification of all systems and sequential resumption of production by each corporate entity based on the verification results. The impact on business performance is being assessed.” At the time of writing, no ransomware groups claimed LG Energy Solution as a victim on their extortion portals. It is unclear whether the incident involved data encryption, whether customer or LG data has been compromised, which systems were compromised, and how initial access was achieved. BleepingComputer has contacted LG Energy Solution for additional details about the incident, and a spokesperson shared the following statement: \"As of 3:00 PM today (Dec. 7 KST), 7 of our 15 global production facilities have completed system inspection and resumed production. The remaining facilities are expected to resume production in phases following safety checks, and we will provide an update on the timing of full resumption once it is confirmed.\" The representative said that the company is working closely with \"relevant authorities to investigate the precise circumstances surrounding the incident and the extent of the impact.\" \"We are maintaining round-the-clock emergency response operations and will make every effort to minimize the impact on our customers and business partners,\" the company said. In an updated statement, the company spokesperson also said that \"as of 10:00 PM today (Dec. 7 KST), 10 of our 15 global production facilities have completed system recovery and resumed production.\" The rest of the facilities will resume production in stages after safety checks. Korea’s Internet and Security Agency (KISA) has reportedly been notified of the incident, but the agency has not yet published a statement. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question",
+   "summary": "LG Energy Solution suspended production at all global facilities after detecting a cyberattack early on December 6, 2026, and is conducting system verification while assessing business impact. As of December 7 KST, 10 of 15 global facilities had resumed production, with the remaining facilities expected to return in phases after safety checks. The incident affected at least South Korea's Ochang Plants 1 and 2, representing 32.4% of the company's current revenue locally, with a higher total worldwide impact across its facilities in the United States, China, Poland, and Canada.",
+   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/12/07/LG.jpg",
+   "image_credit": "BleepingComputer",
+   "image_link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "day": "2026-12-07",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "score": 0.28,
+   "links": [
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    }
+   ],
+   "cves": [],
+   "text": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. HashiCorp is a major cloud infrastructure and cybersecurity software company that IBM acquired in February 2025 for $6.4 billion. It has over 4,800 customers, including 85% of Fortune 500 firms, such as Bloomberg, Comcast, Deutsche Bank, GitHub, JPMorgan Chase, Starbucks, and Vodafone. Its products include the Terraform cloud management platform, the Vault secrets management solution, the Consul service networking tool, and the Packer machine image creation tool. Researchers at application security company Aikido say that the attacker successfully exfiltrated credentials from at least six repositories: HashiCorp Vault, Packer, Terraform AWS provider, Terraform Google provider, Terraform Azure provider, and HashiCorp's developer portal. “On 5 December, two HashiCorp bot accounts, hc-github-team-secure-vault-core and hashibot-web, pushed branches to 12 HashiCorp repositories with GitHub Actions workflows and Go tests that steal CI/CD secrets and cloud identity tokens,” Aikido notes in a report today. The cybersecurity company says that the hacker stole production and staging release keys, signing service credentials, an Artifactory token, a Terraform Registry synchronization token, and multiple GitHub tokens. These credentials could be used to build, sign, and distribute malicious software releases through HashiCorp’s official distribution channels. A Vercel API token has also been exfiltrated and could be used to modify download links and installation instructions on HashiCorp's developer website. The attacker created temporary branches with malicious GitHub Actions workflows and opened pull requests to trigger credential-stealing code in repository test jobs, then deleted most branches and closed the pull requests shortly afterward. The payloads were designed to collect secrets and cloud authentication tokens and send them to external servers and webhooks. Attackers also used public job logs as an exfiltration channel, encoding the stolen secrets in Base64 or hexadecimal to bypass GitHub's secret-masking mechanism. Safety uncertain Aikido noted that it found no malicious code pushed to users through default branches, release branches, published software releases, or the production developer website. Because release-signing credentials were stolen, future releases with a valid digital signature should not be automatically trusted. As of writing, HashiCorp or IBM has not released any public statement on the incident. Aikido recommends that users pin existing software versions, suspend automatic upgrades, retain Terraform lock files, and avoid installing new releases until HashiCorp confirms it has rotated the exposed credentials and remediated the incident. BleepingComputer has contacted both HashiCorp and IBM for a comment on the reported incident, but we have not received a response yet. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question",
+   "summary": "Hackers compromised two HashiCorp bot accounts and ran credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials and other sensitive tokens. The attacker used temporary branches with malicious GitHub Actions workflows and pull requests to exfiltrate secrets and cloud authentication tokens, encoding them in Base64 or hexadecimal via public job logs to bypass GitHub's secret-masking. Aikido found no malicious code distributed to users through default or release branches, but stolen release-signing credentials mean future HashiCorp software releases with valid digital signatures should not be automatically trusted.",
+   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/12/07/key.jpg",
+   "image_credit": "BleepingComputer",
+   "image_link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "day": "2026-12-07",
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "score": 0.28,
+   "links": [
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+    }
+   ],
+   "cves": [],
+   "text": "GTA VI launched on November 19 and by December 1, it was already a widely exploited cybercrime lure. A 10-minute search surfaced 36 unique malicious and highly suspicious domains related to GTA VI. What struck us wasn’t the volume, but the variety: fake cloud gaming platforms, cryptocurrency presale scams, fake PC installers serving real malicious downloads, and credential phishing. Here, we’ll walk through what we found, from subscription scams and card harvesters to infostealers, remote access tools, and a 59-account GitHub operation, and explain why a gamer's infected PC can quickly become an employer's problem. Fake Cloud Gaming: Subscription Scams at Scale The most sophisticated example is goyexa[.]com, registered just 12 days ago. It’s a full fake cloud gaming platform titled “Play GTA VI on iPhone, Android & Windows via Cloud.” It offers three monthly subscription tiers with a Black Friday promotion: $6.99, $12.99, and $22.99, where the site accepts both credit cards and cryptocurrency via OxaPay. The APK (SHA-256: 0334e7fc2b81f49843bee9af383bfcfaf385c1f7dc41e7d1d6188d917a4764fc) download button says download Android from “Google Play” but it serves a 47.5 MB package directly from the site. We reverse engineered it and found that it’s a credit card harvester. The app collects the cardholder’s full name, complete card number, expiry date, and CVC through a custom form, then transmits the raw card data via Api.post(\"/order/card\", ...) to its backend at https://goyexa[.]com/appapi, with no payment processor (no Stripe SDK, no tokenization). After exfiltrating the card data, the app always shows a “card unavailable” screen (showCardUnavailable()), steering the victim toward cryptocurrency payment instead. A second site, the Italian-language giocagta[.]cloud, advertises cloud gaming sessions priced between €5 and €20, requesting payment directly to cryptocurrency wallets. Registered on November 24, it even walks visitors through buying Bitcoin using Revolut, making it easier for people unfamiliar with cryptocurrency to pay. The supposed gaming service is a video loop. Our examination of the site’s code found four prerecorded gameplay videos presented as a live stream. One developer comment makes the deception explicit: “fake live: everyone sees the same point of the video, like a live broadcast.” Visitors have no way to control the game. The booking and support connections are left unconfigured, and the login system is a local demonstration rather than a functioning account service. Instructions left in the payment section tell the operator to insert their own wallet addresses. Both sites capitalize on the same demand: people looking for a way to play GTA VI on PC or mobile. The cloud gaming pitch offers a convincing explanation for how that might be possible, while the polished interface hides the absence of a playable service. Are Your Employees' Gaming PCs Putting Your Org at Risk? One fake GTA VI installer can give an attacker an employee's saved work passwords and active Microsoft 365 session cookies, which get around MFA. Flare monitors stealer log markets and Telegram channels for your organization's exposed credentials and sessions, so your team can revoke access before it's used. Check if your org is affected Fake Installers Serving Real Downloads The domain playgtaonpc[.]com presents a polished fake GTA VI PC installer branded “LEONIDA.SYS”. The site claims to offer a “200 MB native build for Windows and macOS,” including a fabricated FAQ (“Can you play GTA 6 on PC? Yes.”), publishes fake SHA-256 hashes to simulate legitimacy, and uses Telegraph articles as supporting SEO content. The download delivers a 192 MB ZIP containing what looks like a polished GTA VI installer. A progress bar cycles through reassuring messages: “Connecting to Rockstar Games…”, “Verifying license…”, and “Downloading Leonida assets…” The fake installation hides the real activity, starting with the application contacting an attacker-controlled server, downloading additional malware, and executing commands on the victim’s computer. The attackers also repurpose legitimate files from Ankama’s Dofus game to load malicious code, hiding components in a directory called .abra. The installer is built with Electron, a framework widely used for legitimate desktop applications, with its malicious instructions buried in heavily scrambled JavaScript. The ZIP file, executable, or bundled DLLs had zero detections on VirusTotal. Crypto Presales and Purchase Scams A separate campaign involves several sites pushing fraudulent cryptocurrency tokens and fake game purchases. - The website bestgta6[.]live runs a $GTA6 token presale on Solana, complete with a tokenomics chart (40% presale, 25% liquidity, 20% community, 15% team), a roadmap, and a “Connect Wallet” button. This is a well-documented pattern consistent with wallet-drainer attacks. - Meanwhile, gtavibuy[.]store and gtavibuy[.]online (identical sites on the same IP, registered November 10) advertise “50% DISCOUNT PAY CRYPTO” for an advance game purchase. These sites feature a full payment backend (/pay-api/v1/) that generates invoices and accepts BTC, ETH, and USDT (both TRC-20 and ERC-20). - The most elaborate purchase scam we found, grand-theft-auto[.]xyz, presents a polished storefront selling two fabricated products: a $450 “GTA VI Co-op Bundle,” promising two PS5 copies and an “exclusive co-op module,” and a $150 “GTA VI PC Edition.” Blog posts and search-friendly pages help give the operation the appearance of a legitimate retailer. The checkout process of this site only accepts payment in cryptocurrency, and the code we examined has no destination configured for submitting orders. The site provides a way to send money, but no visible mechanism to register the purchase or arrange delivery, so behind the convincing storefront is an apparent payment trap. GTA VI LEAKS: A Turnkey Phishing Kit Disguised as a Game Key Store “GTA VI LEAKS” combines a convincing storefront with credential and payment theft. Deployed across at least three Tencent EdgeOne addresses (gtavileaks-dpqjihyaqxwh.edgeone[.]dev, gtavileaks-dp6o5swwelcs.edgeone[.]dev, confused-plum-fdmcu66w-dpwzy6dnvgo8.edgeone[.]dev), it advertises discounted game keys and supposedly “loaded” gaming accounts. Countdown timers, fabricated purchase notifications, and claims of more than 8,000 orders encourage visitors to trust the store and pay quickly. We examined the live pages and source code to verify how it works. - A fake Rockstar Social Club login collects email addresses and passwords. - Checkout requests credit-card and billing details, PayPal credentials, or a cryptocurrency wallet address and private key. - The code sends collected information to an operator-configured Discord webhook, along with basic browser and screen details. - A separate field collects six-digit verification codes, potentially supporting account takeover if attackers use them before they expire. A built-in administration panel lets operators change prices, urgency timers, appearance, and the destination for stolen data. Together with its deployment across multiple addresses, these controls indicate a reusable phishing kit. The evidence establishes deliberate data theft; it does not establish how many victims submitted information or whether attackers successfully used the verification codes. Infostealers, RATs, and Meterpreter: The VirusTotal Picture A search of VirusTotal for files named “GTAVI” or “GTA VI,” flagged by at least five antivirus engines, returned more than 20 distinct malware samples submitted in just two weeks. The findings show how the same promise (access to GTA VI) can conceal different threats. Credential Theft Features Prominently Fake installers distribute Blank Grabber and Vidar, malware designed to steal passwords, browser data, and other sensitive information. One supposed “leaked build” uses an intermediate downloader to deliver Vidar. Another installer received a mix of credential-stealing and ransomware labels, although antivirus labels alone do not establish its exact capabilities. Other Downloads Give Attackers Remote Access One GTA VI-themed package delivers XWorm, allowing attackers to record keystrokes, capture screenshots, and maintain access to the computer. Several others contain Meterpreter, a tool that can give an attacker extensive control over a compromised system. Together, these submissions show GTA VI serving as a lure across multiple malware families and delivery methods. The submission dates capture recent activity in VirusTotal; they do not establish when each campaign began or how many people were infected. A Fake Emulator Exposes a Huge GitHub Operation Our investigation began with a GitHub repository promising to run GTA VI on Windows through a supposed PS5 emulator. Detailed setup guides and polished download buttons made the project look credible, but the download delivered malware designed to weaken Microsoft Defender’s protections and deploy Cobalt Strike Beacon, giving attackers remote access to the computer. The malicious files were tucked into GitHub Release downloads, leaving the repository’s visible code free of the payload. Following shared files, commit patterns, and download links, we mapped 59 linked GitHub accounts and organizations spanning 124 malicious repositories. Two snapshots that captured the release’s download counter figure showed an increase from 193 to 329 (70%) in roughly 12 hours, which could suggest how quickly the lure attracted downloads. Hard to Keep Up: One Lure, Many Operations at Scale GTA VI illustrates the bombardment of lures users face: fake stores, phishing pages, malicious installers, and convincing GitHub projects, each offering another opportunity to steal money, credentials, or access. A compromised gaming computer can also expose an employer through saved work passwords and active sessions. Flare threat intelligence data strongly suggests that GTA VI gamers ",
+   "summary": "GTA VI has been widely exploited as a cybercrime lure since its November 19 launch, with 36 malicious domains identified by December 1 hosting fake cloud gaming platforms, cryptocurrency scams, and credential phishing pages. Fake installers and phishing kits distribute infostealers like Vidar and Blank Grabber, remote access tools such as XWorm and Meterpreter, and a 59-account GitHub operation delivering Cobalt Strike Beacon, compromising saved credentials, browser cookies, and MFA-bypassing session tokens. These attacks pose direct organizational risk, as stolen Microsoft 365 session tokens and active cookies have been found on infected gamers' machines, enabling attackers to hijack authenticated corporate sessions.",
+   "image_url": "https://www.bleepstatic.com/content/posts/2026/12/07/gaming-consoles.jpg",
+   "image_credit": "BleepingComputer",
+   "image_link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "day": "2026-12-07",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "score": 0.28,
+   "links": [
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+    }
+   ],
+   "cves": [],
+   "text": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. DoorDash has not disclosed the number of affected users, while HIBP's verification confirmed the data's authenticity and that it was not recycled from older leaks. American online food ordering and delivery platform DoorDash disclosed on December 3 that threat actors using AI tools exploited a vulnerability in its systems and gained unauthorized access. The attacker checked its systems for vulnerabilities on October 22 and November 25. It is unclear when the hacker breached the systems, but the company confirmed that they stole data such as names, email addresses, phone numbers, delivery addresses, and drop-off locations. Passwords, payment card information, full bank account details, and drivers' government-issued identification numbers were not exposed. A new ransomware group called ‘The Cabal’ claimed the DoorDash attack on December 4 and published on their extortion site a data sample of 6.9 million rows. The threat actor claimed to hold a \"row corpus\" of more than 300 million consumer records, including names, addresses, emails, emailmd5, and phone numbers. HIBP analyzed the received data and confirmed it contains 273.9 million unique email addresses described to originate from the DoorDash breach. It should be noted that by the latest statistics, the company has a customer base of 56 million, most of it in the United States. According to the breach platform, 56% of the email addresses were already in its database from previous data breaches, leaving approximately 120.5 million newly exposed addresses. DoorDash said that it notified all impacted users, but this appears to be true only for partners, and there are no reports of users receiving such communication. The food and delivery platform has yet to disclose the number of impacted individuals. BleepingComputer has contacted the company with a related request, but we have not received a response yet. The Cabal is a new ransomware group that has so far claimed three major organizations in the U.S., Japan, and Canada. In its manifesto, The Cabal portrays itself as a clandestine organization that has conducted surveillance for centuries, but has now decided to turn against those it previously served after they commercialized, mishandled, and leaked people’s private information. The group presents its data leaks as retribution for institutional failures to protect people’s privacy. Despite providing a set of contact details, the terms under its ‘modus operandi’ mention that they do not negotiate or respond to communications. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question",
+   "summary": "The DoorDash hack exposed approximately 274 million unique email addresses, verified by Have I Been Pwned as authentic and not recycled from older leaks. Threat actors used AI tools to exploit a vulnerability in DoorDash's systems, stealing names, email addresses, phone numbers, delivery addresses, and drop-off locations, while passwords, payment card information, full bank account details, and drivers' government-issued identification numbers were not exposed. A new ransomware group called The Cabal claimed the attack and published a data sample, with the threat actor holding a corpus of over 300 million consumer records including names, addresses, emails, and phone numbers.",
+   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/12/07/doordash.jpg",
+   "image_credit": "BleepingComputer",
+   "image_link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+  },
+  {
+   "id": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "day": "2026-12-07",
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "score": 0.28,
+   "links": [
+    {
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
+    }
+   ],
+   "cves": [],
+   "text": "Cybersecurity startup Method Security has raised $140 million in a Series B funding round that brings the total raised by the company to $166 million and its valuation to $1.4 billion. The new investment round was led by Elad Gil and Thrive Capital, with additional support from 137 Ventures, Andreessen Horowitz, Blackstone, Cognition Ventures, General Catalyst, Glynn Capital, Pax Ventures, and Positive Sum. Method builds cyber mission systems that combine AI models, agents, and security tools to enable organizations to stress-test production systems and identify security defects before attackers do. The platform allows organizations to conduct cyber operations at scale while continuously controlling what agents can do, where they operate, and when they require human approval. Method’s solution works across cloud, on-premises, and restricted environments, including critical systems used by finance, energy, and military organizations. Its platform is already used by Blackstone, the US Cyber Command, and the US Space Force (Method received a $30 million STRATFI award to build space-mission cyber resilience). Method also partners with OpenAI and Palantir. The startup has 37 employees, operating a forward-deployed engineering model, where its technicians are placed alongside customers for platform deployment. Method will use the new funding to expand its engineering and deployment teams to reach more organizations in the US. Founded in 2023 by former Palantir cyber leaders Sam Jones (CEO), Dan Kelly (President), and Sean Hacker (CTO), Method operates out of New York City and Washington, D.C. “AI agents are unleashing cyber offense at a scale we’ve never seen before, and there’s a growing sense that defenders are fighting a losing battle. But America has the world’s most advanced AI technology, the most capable cyber operators, and an intimate knowledge of the terrain we’re defending,” Jones said. “Defenders should have the upper hand on their own territory. We built Method to put that intelligence in their hands, under their command, so they can protect the institutions our country depends on while giving our nation the capability to project cyber power and deter adversaries,” he added. Related: Aikido Security’s Valuation Climbs to $4B With $370M Funding Round Related: Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model Related: Mint Security Emerges From Stealth With $35 Million in Funding Related: StepSecurity Secures $20 Million to Expand Supply Chain Protection",
+   "summary": "Method Security raised $140 million in a Series B funding round, bringing total funding to $166 million and valuation to $1.4 billion. The company builds cyber mission systems that combine AI models, agents, and security tools to stress-test production systems and identify security defects before attackers. Method's platform operates across cloud, on-premises, and restricted environments, serving organizations like the US Cyber Command, US Space Force, and Blackstone, and will use the new funding to expand its engineering and deployment teams in the US.",
+   "image_url": "https://www.securityweek.com/wp-content/uploads/2025/12/cyber-security-investment.jpeg",
+   "image_credit": "SecurityWeek",
+   "image_link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "day": "2026-12-07",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "score": 0.28,
+   "links": [
+    {
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+    }
+   ],
+   "cves": [],
+   "text": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across multiple methods, systems, and time. For teams that already run an AI SOC, the question is which approaches can provide that broader view. Why single-stage detections fail against AI-driven attacks A single-stage detection triggers on one atomic indicator, such as a file hash or a known-bad domain. It doesn’t have a view of what happened before or after the event. These simple detections are easy to build and deploy, but also easy for an attacker to evade. Because the rule is limited to a specific indicator or behavior, it may catch one part of an intrusion while allowing the attacker to continue using other techniques or systems the rule doesn't cover. Detection evasion isn't the only problem, either. Alert volume forces SOCs to prioritize critical alerts, leaving medium and low-severity alerts lingering in the queue. Knowing this, attackers can chain lower-level vulnerabilities to reach their objective without touching a high-severity exploit that would trigger a critical alert. Multi-layer and multi-stage detection: two parts of one defense Multi-layer and multi-stage detection aren't competing approaches. Vijit Nair, SVP of Product at Corelight, explains that they work together. Multi-layer detection makes evasion harder, and multi-stage detection connects what the layers find into a single picture of the attack, which gives defenders a model that AI-driven attackers can't easily outpace. Multi-layer detection uses several detection engines to examine network activity. Each layer applies different logic, much like a home with a camera, alarm system, and other safeguards is harder to defeat than a home with just one. Nair describes several of the layers a network detection and response (NDR) platform combines: - Signature- and IOC-based detections: match network activity to known threats and indicators - Behavioral detections: identify attacker tools from how they behave on the network, such as the Sliver C2 framework or ransomware - Machine learning: detects evasive activity using network-specific models, such as C2 tunnels hidden in DNS traffic, domain generation algorithm (DGA) attacks, and data exfiltration over common protocols - Anomaly detection: learns what's normal for assets and entities on each network and how they relate, then flags deviations from normal, while comparing similar entities to reduce false positives Each layer produces its own findings, and multi-stage detection connects them. How multi-stage detection differs from multi-layer detection Where multi-layer detection looks at the same activity from several angles, multi-stage detection describes how an attack unfolds across the network. It correlates signals and detections across entities, sessions, and time to trace a full attack chain, from initial access through lateral movement to data exfiltration. The layers supply the individual findings and the stages connect them, so SOC analysts and incident responders can distinguish novel from malicious behavior. An asset that behaves anomalously, such as a device that starts talking to an application the rest of its subnet doesn’t, may be harmless if no other attack pattern is associated with it. The same asset matching threat intelligence and signature hits, a probable C2 connection flagged by machine learning, and a first-ever connection to a data store forms a pattern worth acting on, says Nair. Correlation is also how multi-stage detection tackles the alert volume problem, since lower-severity findings that would wait in isolation can increase the priority of a detection once they connect to others. Time is another way multi-stage detections can help the SOC. AI agents have infinite patience, so attackers can use them to automate low-and-slow attacks, in which an actor gets a foothold in the network and waits patiently, for weeks or months, until they take the next move. A point-in-time analysis can miss that pattern, whereas behavioral baselines offer insight; a dormant asset that hasn’t been active on the network in 30 days and suddenly makes a high number of API calls stands out against its own historical baseline. Together, the two approaches cover both sides of the problem. Layers make each detection harder to evade, and stages connect what the layers find across entities and time. That’s how SOCs using multi-layer and multi-stage detections can catch what single detections miss. Why AI SOC investigations depend on network evidence Nair shares that one energy customer reported observing an attack cadence every eight seconds, with about 17,000 attacks over 36 hours. The customer had been relying on its SIEM to receive and triage alerts, but alerts took approximately 15 minutes to appear there. That delay was far too long, so the team is building real-time, closed-loop pipelines that act directly on NDR detections. Correlating this much activity at the same hyper speed attackers are operating at requires AI, which is only as strong as the data it has to analyze. NDR records network activity as rich, high-fidelity evidence. This detailed record of what's happening across the environment gives analysts and AI the depth to decide what's good or bad. Evidence can be enriched with endpoint, identity, and cloud data and mapped into a graph of how users, assets, and applications relate; this context drives AI accuracy, which is critical to both analysts and agents. AI agents can then run first-level investigations autonomously. Agents review alerts for an entity across different engines, reach a conclusion, assign severity, and attach the evidence, so findings reach human analysts pre-investigated. The result is a multi-stage investigation that accounts for signals from every detection engine associated with that entity. How SOC analysts come to trust AI agents Security practitioners are natural skeptics. They'll trust agentic AI to absorb first-level investigations only if they can understand its reasoning, see the guardrails that guide its work, and know the origin of its data. To achieve trust, Nair says analysts should be able to review a platform’s AI logic and processes at every step. \"It's not a black box,” he continues. In an open model, analysts should be able to review conclusions, and when they disagree, be able to provide feedback to the agent so it learns. This loop allows trust to build slowly, and gain more authority as results hold up. As an example, Nair points to a customer that had tuned its system to reduce alert volume for human analysts. Within a few weeks, the team realized that if AI handled the volume, they no longer needed to care how many alerts were generated. As confidence in the agent's analysis grew, they removed the tuning and sent every alert through AI screening first; analysts now review only the AI's output. Layered, correlated detection for the AI era The question at the start of this article was, “Which detection approaches hold up against AI-driven attacks?” Nair's answer is that multi-layer detection engines and multi-stage correlation work together to catch what individual detections miss. By correlating signals across entities, sessions, and time, SOCs can identify complex, evasive threats that might otherwise go unnoticed. For teams that build or run an AI SOC, that points to NDR, where rich network evidence gives AI agents the context to investigate accurately. About Corelight Your AI SOC is only as effective as the data behind it. Corelight network detection and response (NDR) delivers data that’s open, transparent, and explainable—helping detect evasive threats, reduce triage time, and enable agentic AI throughout the SOC. Corelight’s structured network evidence preserves protocol-level context to produce a more complete dataset for investigation and AI. When analysts and AI can reason from evidence instead of isolated alerts or metadata, they can validate findings, reconstruct activity, and reach more reliable conclusions. Learn more about Corelight at https://corelight.com/cp/elitedefense",
+   "summary": null,
+   "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg",
+   "image_credit": "The Hacker News",
+   "image_link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
   }
  ],
  "pending": {
@@ -1214,6 +1278,22 @@
   "CVE-2026-129245": "2026-11-25",
   "CVE-2026-129244": "2026-11-25",
   "CVE-2026-129242": "2026-11-25",
-  "CVE-2026-98232": "2026-12-04"
+  "CVE-2026-98232": "2026-12-04",
+  "CVE-2026-141839": "2026-12-07",
+  "CVE-2026-141857": "2026-12-07",
+  "CVE-2026-133468": "2026-12-07",
+  "CVE-2026-141764": "2026-12-07",
+  "CVE-2026-141380": "2026-12-07",
+  "CVE-2026-141722": "2026-12-07",
+  "CVE-2026-141896": "2026-12-07",
+  "CVE-2026-141840": "2026-12-07",
+  "CVE-2026-141687": "2026-12-07",
+  "CVE-2026-141847": "2026-12-07",
+  "CVE-2026-141903": "2026-12-07",
+  "CVE-2026-141690": "2026-12-07",
+  "CVE-2026-141728": "2026-12-07",
+  "CVE-2026-141877": "2026-12-07",
+  "CVE-2026-141751": "2026-12-07",
+  "CVE-2026-141711": "2026-12-07"
  }
 }
