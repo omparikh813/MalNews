@@ -2,7 +2,7 @@
 #   uv pip compile --generate-hashes --python-version 3.12 -o requirements.txt requirements.in
 feedparser>=6.0.11
 trafilatura>=2.0
-rapidfuzz>=3.9
+rapidfuzz>=3.14.7
 requests>=2.32.3
 jinja2>=3.1.6
 weasyprint>=66
