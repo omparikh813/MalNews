@@ -87,53 +87,6 @@
  },
  "history": [
   {
-   "id": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "day": "2026-12-20",
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "score": 0.3415,
-   "links": [
-    {
-     "publisher": "SecurityWeek",
-     "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-    }
-   ],
-   "cves": [
-    "CVE-2026-146857",
-    "CVE-2026-146859",
-    "CVE-2026-146868",
-    "CVE-2026-146879",
-    "CVE-2026-146888",
-    "CVE-2026-155111",
-    "CVE-2026-155112",
-    "CVE-2026-155117",
-    "CVE-2026-155120",
-    "CVE-2026-155121"
-   ],
-   "text": "Mitel has identified the eight MiCollab and MiVB SVI vulnerabilities exploited in attacks it warned about earlier this month, and CISA has added them to its KEV catalog. Mitel first warned of in-the-wild exploitation on December 2, without naming the flaws, and updated its advisory with vulnerability details, severity ratings, product impact, and resolution details on December 17. The exploited flaws are tracked as CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146888, CVE-2026-155111, CVE-2026-155112, and CVE-2026-155117. CVE-2026-146857 (CVSS score of 7.2) is an insufficient input validation weakness in the Audio, Web and Video Conferencing (AWV) component of MiCollab that could allow an attacker to mount an SQL injection attack and execute arbitrary OS commands. Successful exploitation requires administrative privileges. CVE-2026-146859 (CVSS score of 7.2) is described as an improper handling of user-controlled input issue in AWV that could allow an attacker authenticated as an administrator to execute arbitrary commands with system privileges, potentially achieving remote code execution (RCE). CVE-2026-146868 (CVSS score of 9.9) is an arbitrary file upload vulnerability in the MiCollab Client Service component of MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI). Caused by insufficient validation of uploaded content, it could allow an authenticated attacker to upload specially crafted files and achieve RCE in the context of the web server. The attacker could access sensitive information, tamper with system configuration and application data, and disrupt services. CVE-2026-146879 (CVSS score of 6.5) involves hardcoded service account credentials in the AWV component, allowing unauthenticated, remote attackers to access conferencing functionality. The attacker could create and schedule conferences and access conference metadata. CVE-2026-146888 (CVSS score of 9.0) is an insufficient parameter sanitization vulnerability in AWV that could allow attackers to inject commands and achieve RCE. It can be exploited remotely without authentication, but requires prior knowledge of an active conference call identifier. CVE-2026-155111 (CVSS score of 8.1) is described as an insecure web server configuration in AWV that could lead to command injection, potentially allowing attackers to execute pre-staged malicious content within the context of the web server. CVE-2026-155112 (CVSS score of 8.8) is another instance of insufficient parameter sanitization in AWV leading to command injection. An authenticated attacker could exploit it to achieve RCE. CVE-2026-155117 (CVSS score of 7.8) is an improper validation of externally supplied configuration files in the NuPoint Unified Messaging (NPM) component of MiCollab that could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges. The security defects impact MiCollab versions 10.3.0.18 and earlier, and MiVB SVI versions R2.1.0.9-5 and earlier, and were patched in MiCollab 10.3 HF1 (10.3.0.105) and MiVB SVI R2.1.0.9-6. Mitel also released configuration guidance and a hardening script to help customers reduce exposure. “Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should upgrade to the available solutions and review the additional hardening measures to reduce exposure to exploitation without delay and/or take appropriate actions to reduce risk to their deployments,” Mitel says. The MiCollab update also resolves seven other flaws, including two max-severity command injection issues (CVE-2026-155120 and CVE-2026-155121) leading to unauthenticated RCE. “Mitel has confirmed active exploitation of CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111 and CVE-2026-155112. The remaining vulnerabilities were identified through internal security testing or reported by security researchers; Mitel has not confirmed active exploitation of these,” the company notes. On Friday, CISA added all eight security holes to its Known Exploited Vulnerabilities (KEV) catalog, urging federal civilian agencies to patch them by December 21 and to perform forensic triage, in line with BOD 26-04 requirements. The newly identified bugs are separate from five other MiCollab flaws that CISA added to KEV in November, after they were exploited as zero-days in a suspected AI-assisted campaign. Related: Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks Related: PHP Security Updates Resolve Critical Code Execution Vulnerabilities Related: Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "summary": "Mitel identified eight MiCollab and MiVB SVI vulnerabilities, including CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146888, CVE-2026-155111, CVE-2026-155112, and CVE-2026-155117, that were exploited in-the-wild and added to CISA's KEV catalog. The flaws range from SQL injection and arbitrary file uploads to hardcoded credentials and command injection, affecting MiCollab versions 10.3.0.18 and earlier and MiVB SVI R2.1.0.9-5 and earlier. Mitel released patches in MiCollab 10.3 HF1 and MiVB SVI R2.1.0.9-6, along with configuration guidance and a hardening script to reduce exposure.",
-   "image_url": "https://www.securityweek.com/wp-content/uploads/2026/11/Mitel.jpeg",
-   "image_credit": "SecurityWeek",
-   "image_link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "day": "2026-12-20",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "score": 0.28,
-   "links": [
-    {
-     "publisher": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
-    }
-   ],
-   "cves": [],
-   "text": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. Known online as “Digit,” “Digits,” and “.”, he was also involved in a hotel reservation fraud scheme. According to the press release, between February and October 2025, Artem Vladimirovich Revenskii worked closely with Sector16, a hacking group backed by the Russian government that targets oil and gas infrastructure in the U.S. and various European countries. The attacks primarily targeted industrial control systems (ICS) and supervisory control and data acquisition (SCADA) systems. According to the U.S. Department of Justice (DoJ), Revenskii met the Sector16 group leader in early 2025 and later agreed to fund their attacks and help commercialize the hacking activities. Revenskii proposed an aggressive pitch for Sector16 to present to prospective customers, highlighting the group’s ability to cause fires, explosions, and even loss of life at targeted facilities. One case highlighted by the DOJ was a Sector16 attack in October 2025, where the hackers manipulated SCADA settings at a natural gas facility in Ukraine, triggering a critical system error. The attackers aimed to cause at least $600,000 in damage to the facility, although it remains unclear how much of that objective they achieved. In the U.S., Sector16 compromised between four and seven SCADA systems, including those at an oil and gas facility in North Dakota. Hotel reservation fraud Between October 2024 and October 2025, Revenskii collaborated with various accomplices, including members of the 22C hacking group, to make fraudulent hotel reservations using stolen credentials and payment information. He obtained and distributed a spreadsheet containing tens of thousands of credentials for travel booking websites, supporting the operation. “A co-conspirator attempted to use the usernames and passwords to log in to victims’ accounts to see if the victims’ payment information was saved there,” U.S. DOJ says. “If they were, Revenskii’s accomplices would use that information to fraudulently book hotel rooms. If the username-and-password combination did not work, one co-conspirator used brute force methods such as guessing common passwords.” Once the bookings were made, hotel employees who were bribed to participate in the scheme would send the proceeds to Revenskii and his co-conspirators. In parallel, Revenskii created fake travel websites that infected visitors with malware, giving him access to victims’ computers and, by extension, their personal and financial information. U.S. authorities say the financial goal of the hotel fraud was around $150,000. Revenskii has been in federal custody since November 2025 and pleaded guilty this year on May 14 to counts of conspiracy to commit wire fraud, conspiracy to intentionally damage a protected computer without authorization, aggravated identity theft. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question",
-   "summary": "Artem Vladimirovich Revenskii was sentenced to 100 months in prison for conspiring with the Russian state-sponsored hacking group Sector16 to breach and disrupt U.S. oil and gas infrastructure using SCADA and industrial control systems. He also ran a hotel reservation fraud scheme from October 2024 to October 2025 that used stolen credentials, fake travel websites, and bribed employees to fraudulently book rooms, with a financial goal of about $150,000. Revenskii pleaded guilty to conspiracy to commit wire fraud, conspiracy to intentionally damage a protected computer without authorization, and aggravated identity theft.",
-   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg",
-   "image_credit": "BleepingComputer",
-   "image_link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
-  },
-  {
    "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
    "day": "2026-12-21",
    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
@@ -1312,6 +1265,42 @@
    "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
    "image_credit": "The Hacker News",
    "image_link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "day": "2026-12-27",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "score": 0.28,
+   "links": [
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    }
+   ],
+   "cves": [],
+   "text": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. Vodafone is a British telecommunications giant that provides mobile and fixed-line services to approximately 361 million customers across 15 countries. Its UK operations, which merged with Three in 2025, serve approximately 28 million customers. In a statement to BleepingComputer, Vodafone confirmed that it discovered unauthorized access to its systems on December 22, 2026, and immediately took the affected systems offline. \"Our investigation confirmed that an unauthorised third party accessed limited information about some customers,\" Vodafone told BleepingComputer. \"We notified affected customers directly about the incident, the information that may have been accessed, our response and steps they can take to protect themselves.\" According to a data breach notification shared on Reddit, the following types of customer data are believed to have been accessed: - Email addresses and personal contact details - Partial payment card details - Bank account numbers and sort codes - Vodafone account information, including recent device purchases Vodafone told BleepingComputer that fewer than 25,000 customers were affected and that the information varied by customer. The data breach notification states that the exposed data does not include PINs, online banking logins, or passwords. \"We’ve detected no further suspicious activity since the incident. We’ve notified UK authorities and regulators as standard practice and will continue taking steps to protect affected customers,\" Vodafone told BleepingComputer. \"The incident has not affected communication services.\" Vodafone also says it reported the incident to the UK's Information Commissioner's Office (ICO). The company is directing impacted customers to its fraud prevention guidance for information on how to protect themselves. Vodafone has not disclosed how the threat actors gained access to its systems or whether customer data was exfiltrated during the attack. BleepingComputer also reported today that Canadian telecommunications giant Rogers Communications suffered a data breach that exposed the personal information and account numbers of internet and television customers. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question",
+   "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers, during which an unauthorized third party accessed limited information including email addresses, personal contact details, partial payment card details, and bank account numbers and sort codes. The company stated that exposed data did not include PINs, online banking logins, or passwords, and that it notified affected customers and UK authorities as standard practice. Vodafone directed impacted customers to fraud prevention guidance and reported no further suspicious activity since the incident on December 22, 2026.",
+   "image_url": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg",
+   "image_credit": "BleepingComputer",
+   "image_link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "day": "2026-12-27",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "score": 0.28,
+   "links": [
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    }
+   ],
+   "cves": [],
+   "text": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. Rogers Communications is one of Canada's largest telecommunications companies, providing wireless, internet, television, and home phone services to residential and business customers. The company told BleepingComputer that it discovered the cybersecurity incident on December 20 and immediately secured the affected platform. The compromised system is used by employees to support residential and business internet and television customers in Ontario, New Brunswick, and Newfoundland. According to Rogers, the customer information exposed in the breach includes names, addresses, email addresses, phone numbers, and Rogers account numbers. The company confirmed that financial information, including credit card numbers, as well as dates of birth and passwords, was not exposed in the incident. \"We immediately secured the platform and started an investigation into the third party’s unauthorized access,\" a Rogers spokesperson told BleepingComputer. \"We take our customers’ privacy very seriously, and we are notifying any potentially impacted customers.\" Rogers says it has notified law enforcement and is continuing to investigate the breach. The company has not disclosed how many customers were affected, how the attackers gained access to its systems, or whether any customer data was stolen. In a data breach notification shared on X, Rogers warns customers to be vigilant for phishing attempts and fraudsters impersonating the company to solicit personal information or make unsolicited offers. The company also recommends using strong, unique passwords and regularly updating the security questions associated with online accounts. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question",
+   "summary": "Rogers Communications is warning customers of a data breach discovered on December 20, after attackers gained access to an internal system used to support internet and TV customers in Ontario, New Brunswick, and Newfoundland. The exposed information includes names, addresses, email addresses, phone numbers, and Rogers account numbers, while financial details, dates of birth, and passwords were not compromised. The company has secured the platform, notified law enforcement, and is urging customers to remain vigilant against phishing and fraud.",
+   "image_url": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg",
+   "image_credit": "BleepingComputer",
+   "image_link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
   }
  ],
  "pending": {
